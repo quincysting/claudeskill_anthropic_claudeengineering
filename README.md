@@ -198,11 +198,13 @@ lists recent product changes that commonly trip people up.
   with an average score of 0.98 with the skill and 0.65 without. The skill loaded in all 24 runs
   of the eight cases that need it and in none of the 6 runs of the two unrelated requests, and
   each of its answers in those eight cases linked at least two official Anthropic pages. The
-  failing case asks for a GitHub Actions review workflow. Claude's answer passed the judge in all
-  three runs, but Claude did not save the workflow file: the sandbox folder was empty and had no
-  git remote, so it asked the user to confirm the folder first. Run results are not in the
-  repository. Reproduce them with `claude plugin eval plugin --runs 3 --no-publish`; add
-  `--keep-temp` and `tools/eval_links.py` checks that every link in the answers is in the catalog.
+  tenth case asks Claude to save a GitHub Actions workflow file, and a run removes `Write` and
+  `Edit` unless the command line grants them, so it could not pass that run. With those tools
+  granted and a small git project as its starting folder, it passed all three runs. Run results
+  are not in the repository. Reproduce them with
+  `claude plugin eval plugin --runs 3 --no-publish --scaffold --allow-tools Write Edit`.
+  `--scaffold` runs that case's `fixture.sh` as you, so read it first. Add `--keep-temp` and
+  `tools/eval_links.py` checks that every link in the answers is in the catalog.
 
 ## Repository layout
 

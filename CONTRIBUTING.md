@@ -43,7 +43,7 @@ maintainer runs it before each release.
 If you change the skill's behaviour, run the evals too:
 
 ```bash
-claude plugin eval plugin --runs 3 --no-publish
+claude plugin eval plugin --runs 3 --no-publish --scaffold --allow-tools Write Edit
 ```
 
 ## Pull requests
