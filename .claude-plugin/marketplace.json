@@ -1,0 +1,15 @@
+{
+  "name": "agent-builder-playbooks",
+  "owner": {
+    "name": "quincysting",
+    "url": "https://github.com/quincysting"
+  },
+  "description": "Community marketplace for the Agent Builder Playbook skill.",
+  "plugins": [
+    {
+      "name": "agent-builder-playbook",
+      "source": "./",
+      "description": "Scenario playbook for engineering with Claude: 40 cards for steering Claude Code and for building agents on the Claude API and Agent SDK, each with a recommended design, build steps, starter files, checks and official Anthropic references."
+    }
+  ]
+}

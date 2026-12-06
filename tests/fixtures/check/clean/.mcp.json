@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "billing": {"command": "billing-mcp", "env": {"BILLING_TOKEN": "${BILLING_TOKEN}"}}
+  }
+}

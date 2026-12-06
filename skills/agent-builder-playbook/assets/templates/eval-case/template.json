@@ -1,0 +1,26 @@
+{
+  "description": "An eval case for a skill or plugin, in the claude plugin eval layout",
+  "files": [
+    {"src": "prompt.md.tmpl", "dst": "evals/{{name}}/prompt.md"},
+    {"src": "criteria.md.tmpl", "dst": "evals/{{name}}/graders/criteria.md"},
+    {"src": "skill-fired.md.tmpl", "dst": "evals/{{name}}/graders/skill-fired.md"}
+  ],
+  "variables": {
+    "name": {
+      "default": "first-case",
+      "pattern": "(?=.{1,64}\\Z)[a-z0-9]+(?:-[a-z0-9]+)*",
+      "help": "the case name in lowercase words joined by hyphens"
+    },
+    "skill": {
+      "default": "agent-builder-playbook",
+      "pattern": "(?=.{1,64}\\Z)[a-z0-9]+(?:-[a-z0-9]+)*",
+      "help": "the skill's directory name, which is the name Claude invokes it by"
+    },
+    "prompt": {
+      "default": "Replace this with a request the skill should handle, phrased the way a user would type it.",
+      "pattern": "[^\\r\\n]{3,2000}",
+      "help": "the user's message, on one line"
+    }
+  },
+  "next_steps": "1. Rewrite graders/criteria.md as concrete PASS and FAIL conditions for this case.\n2. Run the suite from the plugin root: claude plugin eval .\n3. Compare against the no-plugin baseline before trusting a score (https://code.claude.com/docs/en/plugin-evals)."
+}

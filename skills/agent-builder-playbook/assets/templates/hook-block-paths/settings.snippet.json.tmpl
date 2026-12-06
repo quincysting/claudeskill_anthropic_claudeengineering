@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Edit|Write|NotebookEdit)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": {{python|json}},
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/protect_paths.py"],
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

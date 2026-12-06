@@ -1,0 +1,24 @@
+{
+  "description": "A project .mcp.json with one stdio server whose credential comes from an environment variable",
+  "files": [
+    {"src": "mcp.json.tmpl", "dst": ".mcp.json"}
+  ],
+  "variables": {
+    "server": {
+      "default": "internal-api",
+      "pattern": "(?=.{1,64}\\Z)[a-z0-9]+(?:-[a-z0-9]+)*",
+      "help": "a short server name in lowercase words joined by hyphens"
+    },
+    "command": {
+      "default": "internal-api-mcp",
+      "pattern": "[A-Za-z0-9_.:/@-]{1,200}",
+      "help": "the executable that starts the MCP server"
+    },
+    "token_var": {
+      "default": "INTERNAL_API_TOKEN",
+      "pattern": "[A-Z][A-Z0-9_]{1,60}",
+      "help": "the environment variable that holds the server's credential"
+    }
+  },
+  "next_steps": "1. Set {{token_var}} in your shell or secret manager; never write the value into .mcp.json.\n2. Start Claude Code in this folder and approve the project server when asked; /mcp shows its status.\n3. Give the server only the tools the task needs, and prefer read-only tools until writes are proven safe.\n4. Lint: python scripts/check.py .mcp.json"
+}

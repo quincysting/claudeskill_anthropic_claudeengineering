@@ -1,0 +1,24 @@
+{
+  "description": "A short project CLAUDE.md: commands, conventions Claude cannot infer, pointers to detail",
+  "files": [
+    {"src": "CLAUDE.md.tmpl", "dst": "CLAUDE.md"}
+  ],
+  "variables": {
+    "project": {
+      "default": "This project",
+      "pattern": "[^\\r\\n<>]{2,100}",
+      "help": "the project name"
+    },
+    "build_command": {
+      "default": "npm run build",
+      "pattern": "[^\\r\\n`]{1,200}",
+      "help": "the build command"
+    },
+    "test_command": {
+      "default": "npm test",
+      "pattern": "[^\\r\\n`]{1,200}",
+      "help": "the test command"
+    }
+  },
+  "next_steps": "1. Replace the commented examples with rules this codebase really needs; delete what Claude can learn by reading the code.\n2. Keep it short: every line is loaded into every session. Move detail into imported files (@path) or skills.\n3. Rules that must hold every time belong in a hook or a permission rule, not only here.\n4. Lint: python scripts/check.py CLAUDE.md"
+}

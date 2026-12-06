@@ -1,0 +1,25 @@
+{
+  "description": "A PostToolUse hook that runs your formatter on each file Claude edits",
+  "files": [
+    {"src": "format_on_edit.py.tmpl", "dst": ".claude/hooks/format_on_edit.py"},
+    {"src": "settings.snippet.json.tmpl", "dst": ".claude/settings.format-on-edit.snippet.json"}
+  ],
+  "variables": {
+    "formatter": {
+      "default": "ruff format",
+      "pattern": "[A-Za-z0-9_.:/\\\\ =-]{1,200}",
+      "help": "the formatter command; the file path is appended, and it runs without a shell"
+    },
+    "extensions": {
+      "default": ".py",
+      "pattern": "[A-Za-z0-9., ]{1,100}",
+      "help": "comma-separated file extensions to format, for example .py, .pyi"
+    },
+    "python": {
+      "default": "python3",
+      "pattern": "[A-Za-z0-9_.:/\\\\-]{1,200}",
+      "help": "the Python interpreter Claude Code should run; on Windows usually python or py"
+    }
+  },
+  "next_steps": "1. Merge .claude/settings.format-on-edit.snippet.json into .claude/settings.json.\n2. Make sure `{{formatter}}` runs from the project root in your terminal first.\n3. On Windows, set \"command\" to python or py (or rerun with --set python=python).\n4. A failing formatter exits 2, which shows its error to Claude without undoing the edit.\n5. Lint: python scripts/check.py .claude"
+}

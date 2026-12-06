@@ -1,0 +1,2327 @@
+{
+ "version": 1,
+ "generated": "2026-12-06",
+ "sources": [
+  {
+   "id": "api:about-claude/models/choosing-a-model",
+   "title": "Choosing a model (Choosing the right model)",
+   "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:about-claude/models/migration-guide",
+   "title": "Upgrade between model versions (Migration guides)",
+   "url": "https://platform.claude.com/docs/en/about-claude/models/migration-guide",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:about-claude/models/optimizing-for-cost-and-intelligence",
+   "title": "Optimizing for cost and intelligence",
+   "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:about-claude/pricing",
+   "title": "Pricing",
+   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/agent-skills/best-practices",
+   "title": "Best practices (Skill authoring best practices)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "skills",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/agent-skills/overview",
+   "title": "Overview (Agent Skills)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "skills",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/mcp-connector",
+   "title": "MCP connector",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/advisor-tool",
+   "title": "Advisor tool",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/build-a-tool-using-agent",
+   "title": "Tutorial: Build a tool-using agent",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/code-execution-tool",
+   "title": "Code execution tool",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/define-tools",
+   "title": "Define tools",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/handle-tool-calls",
+   "title": "Handle tool calls",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/how-tool-use-works",
+   "title": "How tool use works",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/manage-tool-context",
+   "title": "Manage tool context",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/memory-tool",
+   "title": "Memory tool",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/parallel-tool-use",
+   "title": "Parallel tool use",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/programmatic-tool-calling",
+   "title": "Programmatic tool calling",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/strict-tool-use",
+   "title": "Strict tool use",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/tool-runner",
+   "title": "Tool runner (SDK)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/tool-search-tool",
+   "title": "Tool search tool",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:agents-and-tools/tool-use/troubleshooting-tool-use",
+   "title": "Troubleshooting (Troubleshooting tool use)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "debugging",
+    "mcp",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:api/rate-limits",
+   "title": "Rate limits",
+   "url": "https://platform.claude.com/docs/en/api/rate-limits",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/batch-processing",
+   "title": "Batch processing",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/citations",
+   "title": "Citations",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/compaction",
+   "title": "Compaction (Compaction overview)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/compaction-on-demand",
+   "title": "Compact on demand (Compaction on demand)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/compaction-threshold",
+   "title": "Threshold compaction (Compaction at a token threshold)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/context-editing",
+   "title": "Context editing",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/context-windows",
+   "title": "Context windows",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/effort",
+   "title": "Overview (Effort)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/embeddings",
+   "title": "Embeddings",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/handling-stop-reasons",
+   "title": "Stop reasons and fallback",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/prompt-caching",
+   "title": "Prompt caching",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "title": "Prompting best practices",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "prompting",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/prompt-engineering/overview",
+   "title": "Overview (Prompt engineering overview)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "prompting"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/search-results",
+   "title": "Search results",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/search-results",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/skills-guide",
+   "title": "Skills in the API (Using Agent Skills with the API)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/skills-guide",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/structured-outputs",
+   "title": "Structured outputs",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/thinking",
+   "title": "Overview (Thinking)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:build-with-claude/token-counting",
+   "title": "Token counting",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:manage-claude/api-and-data-retention",
+   "title": "API and data retention",
+   "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:manage-claude/opentelemetry",
+   "title": "Overview (OpenTelemetry tracing for the Claude API)",
+   "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:manage-claude/usage-cost-analytics-api",
+   "title": "Usage and Cost Analytics API",
+   "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/budgets",
+   "title": "Session budgets",
+   "url": "https://platform.claude.com/docs/en/managed-agents/budgets",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/define-outcomes",
+   "title": "Define outcomes",
+   "url": "https://platform.claude.com/docs/en/managed-agents/define-outcomes",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/memory",
+   "title": "Memory stores (Using agent memory)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/memory",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/multiagent-orchestration",
+   "title": "Multiagent orchestration",
+   "url": "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/overview",
+   "title": "Overview (Claude Managed Agents overview)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/permission-policies",
+   "title": "Permission policies",
+   "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "permissions",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/secure-deployment",
+   "title": "Secure your deployment (Secure your Managed Agents deployment)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "security",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/secure-deployment-risks",
+   "title": "Risks and boundaries (Security risks and sandbox boundaries)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment-risks",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "permissions",
+    "security",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/session-observability",
+   "title": "Inspect and track usage (Inspect sessions and track usage)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/session-observability",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "context",
+    "harness",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:managed-agents/skills",
+   "title": "Agent Skills (Skills)",
+   "url": "https://platform.claude.com/docs/en/managed-agents/skills",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "harness",
+    "skills",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:models/overview",
+   "title": "Models overview",
+   "url": "https://platform.claude.com/docs/en/models/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/develop-tests",
+   "title": "Define success and build evaluations (Define success criteria and build evaluations)",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "evals"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/strengthen-guardrails/increase-consistency",
+   "title": "Increase output consistency",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "evals",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+   "title": "Mitigate jailbreaks (Mitigate jailbreaks and prompt injections)",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "evals",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "title": "Reduce hallucinations",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "evals",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/strengthen-guardrails/reduce-latency",
+   "title": "Reducing latency",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "cost",
+    "evals",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "api:test-and-evaluate/strengthen-guardrails/reduce-prompt-leak",
+   "title": "Reduce prompt leak",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-prompt-leak",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "evals",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:a-harness-for-every-task-dynamic-workflows-in-claude-code",
+   "title": "A harness for every task: dynamic workflows in Claude Code",
+   "url": "https://claude.com/resources/articles/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "architecture",
+    "automation",
+    "context",
+    "cost",
+    "evals",
+    "harness",
+    "knowledge-work",
+    "prompting",
+    "quality",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:agent-observability-on-the-claude-platform",
+   "title": "Agent observability on the Claude Platform",
+   "url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:ai-code-migration",
+   "title": "How Anthropic runs large-scale code migrations with Claude Code",
+   "url": "https://claude.com/resources/articles/ai-code-migration",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "architecture",
+    "automation",
+    "quality",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:best-practices-for-prompt-engineering",
+   "title": "Best practices for prompt engineering for 2026",
+   "url": "https://claude.com/resources/articles/best-practices-for-prompt-engineering",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "prompting",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-agents-that-reach-production-systems-with-mcp",
+   "title": "Building agents that reach production systems with MCP",
+   "url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "automation",
+    "commands",
+    "context",
+    "cost",
+    "mcp",
+    "security",
+    "skills",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "title": "Building agents: When to fold subagents into your main agent loop",
+   "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "automation",
+    "evals",
+    "mcp",
+    "skills",
+    "subagents",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-agents-with-skills-equipping-agents-for-specialized-work",
+   "title": "Building agents with Skills: Equipping agents for specialized work",
+   "url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "automation",
+    "knowledge-work",
+    "mcp",
+    "skills",
+    "team",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-effective-human-agent-teams",
+   "title": "Building effective human-agent teams",
+   "url": "https://claude.com/resources/articles/building-effective-human-agent-teams",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "context",
+    "mcp",
+    "subagents",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-multi-agent-systems-when-and-how-to-use-them",
+   "title": "Building multi-agent systems: When and how to use them",
+   "url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "automation",
+    "context",
+    "mcp",
+    "prompting",
+    "quality",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:building-verification-loops-in-claude-code-with-skills",
+   "title": "Building verification loops in Claude Code with skills",
+   "url": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "automation",
+    "quality",
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:claude-model-and-effort-level-in-claude-code",
+   "title": "Choosing a Claude model and effort level in Claude Code",
+   "url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:claude-tag-guide-for-startups",
+   "title": "The Claude Tag guide for startups",
+   "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "context",
+    "mcp",
+    "quality",
+    "team",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+   "title": "Common workflow patterns for AI agents—and when to use them",
+   "url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "evals",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:harnessing-claudes-intelligence",
+   "title": "Agent Harness Design: 3 Patterns for Harnessing Claude''s Intelligence",
+   "url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "cost",
+    "harness"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:how-ai-helps-break-cost-barrier-cobol-modernization",
+   "title": "COBOL Modernization with AI: Breaking the Cost Barrier",
+   "url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "architecture",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:how-anthropic-enables-self-service-data-analytics-with-claude",
+   "title": "How Anthropic enables self-service data analytics with Claude",
+   "url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "context",
+    "skills",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:how-anthropic-secures-its-ai-native-software-development-lifecycle",
+   "title": "How Anthropic secures its AI-native software development lifecycle",
+   "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "architecture",
+    "automation",
+    "cost",
+    "quality",
+    "security",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+   "title": "How Claude Code works in large codebases: Best practices and where to start",
+   "url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "architecture",
+    "context",
+    "cost",
+    "harness",
+    "team",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:how-to-prepare-for-ai-driven-code-modernization-projects",
+   "title": "How to prepare for AI-driven code modernization projects",
+   "url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "architecture",
+    "automation",
+    "cost",
+    "quality",
+    "security",
+    "team",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:introducing-citations-api",
+   "title": "Introducing Citations on the Anthropic API",
+   "url": "https://claude.com/resources/articles/introducing-citations-api",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "automation",
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:lessons-from-building-claude-code-prompt-caching-is-everything",
+   "title": "Lessons from building Claude Code: Prompt caching is everything",
+   "url": "https://claude.com/resources/articles/lessons-from-building-claude-code-prompt-caching-is-everything",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "cost",
+    "mcp",
+    "prompting",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:maximizing-the-value-of-your-claude-code-sessions",
+   "title": "Maximizing the value of your Claude Code sessions",
+   "url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "automation",
+    "context",
+    "cost",
+    "prompting",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:multi-agent-coordination-patterns",
+   "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+   "url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "subagents",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:steering-claude-code-skills-hooks-rules-subagents-and-more",
+   "title": "Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents",
+   "url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "commands",
+    "context",
+    "hooks",
+    "prompting",
+    "skills",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:the-ai-native-sdlc-playbook",
+   "title": "The AI-native SDLC playbook",
+   "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "architecture",
+    "permissions",
+    "security",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:the-anatomy-of-effective-commerce-agents",
+   "title": "A guide to the anatomy of effective commerce agents",
+   "url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "context",
+    "cost",
+    "evals",
+    "harness",
+    "mcp",
+    "prompting",
+    "security",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:the-new-rules-of-context-engineering-for-claude-5-generation-models",
+   "title": "The new rules of context engineering for Claude 5 generation models",
+   "url": "https://claude.com/resources/articles/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "context",
+    "cost",
+    "mcp",
+    "prompting",
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:using-claude-code-session-management-and-1m-context",
+   "title": "Using Claude Code: session management and 1M context",
+   "url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "context",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "blog:using-claude-md-files",
+   "title": "Using CLAUDE.md files: Customizing Claude Code for your codebase",
+   "url": "https://claude.com/resources/articles/using-claude-md-files",
+   "publisher": "Anthropic",
+   "kind": "article",
+   "topics": [
+    "api",
+    "architecture",
+    "automation",
+    "commands",
+    "context",
+    "mcp",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/agent-loop",
+   "title": "How the agent loop works",
+   "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "harness"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/cost-tracking",
+   "title": "Track cost and usage",
+   "url": "https://code.claude.com/docs/en/agent-sdk/cost-tracking",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/custom-tools",
+   "title": "Give Claude custom tools",
+   "url": "https://code.claude.com/docs/en/agent-sdk/custom-tools",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/hooks",
+   "title": "Intercept and control agent behavior with hooks",
+   "url": "https://code.claude.com/docs/en/agent-sdk/hooks",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "hooks"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/hosting",
+   "title": "Hosting the Agent SDK",
+   "url": "https://code.claude.com/docs/en/agent-sdk/hosting",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "harness"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/mcp",
+   "title": "Connect to external tools with MCP",
+   "url": "https://code.claude.com/docs/en/agent-sdk/mcp",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/modifying-system-prompts",
+   "title": "Modifying system prompts",
+   "url": "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "prompting"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/observability",
+   "title": "Observability with OpenTelemetry",
+   "url": "https://code.claude.com/docs/en/agent-sdk/observability",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/overview",
+   "title": "Agent SDK overview",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/permissions",
+   "title": "Configure permissions",
+   "url": "https://code.claude.com/docs/en/agent-sdk/permissions",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/secure-deployment",
+   "title": "Securely deploying AI agents",
+   "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "security",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/sessions",
+   "title": "Work with sessions",
+   "url": "https://code.claude.com/docs/en/agent-sdk/sessions",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/skills",
+   "title": "Extend agents with skills",
+   "url": "https://code.claude.com/docs/en/agent-sdk/skills",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "skills",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/structured-outputs",
+   "title": "Get structured output from agents",
+   "url": "https://code.claude.com/docs/en/agent-sdk/structured-outputs",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "automation",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/subagents",
+   "title": "Subagents in the SDK",
+   "url": "https://code.claude.com/docs/en/agent-sdk/subagents",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/typescript",
+   "title": "Agent SDK reference - TypeScript",
+   "url": "https://code.claude.com/docs/en/agent-sdk/typescript",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-sdk/user-input",
+   "title": "Handle approvals and user input",
+   "url": "https://code.claude.com/docs/en/agent-sdk/user-input",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agent-teams",
+   "title": "Orchestrate teams of Claude Code sessions",
+   "url": "https://code.claude.com/docs/en/agent-teams",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:agents",
+   "title": "Run agents in parallel",
+   "url": "https://code.claude.com/docs/en/agents",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:auto-mode-config",
+   "title": "Configure auto mode",
+   "url": "https://code.claude.com/docs/en/auto-mode-config",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:best-practices",
+   "title": "Best practices for Claude Code",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:checkpointing",
+   "title": "Checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:claude-directory",
+   "title": "Explore the .claude directory",
+   "url": "https://code.claude.com/docs/en/claude-directory",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:cli-reference",
+   "title": "CLI reference",
+   "url": "https://code.claude.com/docs/en/cli-reference",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:code-review",
+   "title": "Code Review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:code-review-customize",
+   "title": "Customize Code Review",
+   "url": "https://code.claude.com/docs/en/code-review-customize",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:code-review-local",
+   "title": "Review locally with /code-review",
+   "url": "https://code.claude.com/docs/en/code-review-local",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:commands",
+   "title": "Commands",
+   "url": "https://code.claude.com/docs/en/commands",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:common-workflows",
+   "title": "Common workflows",
+   "url": "https://code.claude.com/docs/en/common-workflows",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:context-window",
+   "title": "Explore the context window",
+   "url": "https://code.claude.com/docs/en/context-window",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:costs",
+   "title": "Manage costs effectively",
+   "url": "https://code.claude.com/docs/en/costs",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:debug-your-config",
+   "title": "Debug your configuration",
+   "url": "https://code.claude.com/docs/en/debug-your-config",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "debugging"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:features-overview",
+   "title": "Extend Claude Code",
+   "url": "https://code.claude.com/docs/en/features-overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:github-actions",
+   "title": "Claude Code GitHub Actions",
+   "url": "https://code.claude.com/docs/en/github-actions",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:gitlab-ci-cd",
+   "title": "Claude Code GitLab CI/CD",
+   "url": "https://code.claude.com/docs/en/gitlab-ci-cd",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:goal",
+   "title": "Keep Claude working toward a goal",
+   "url": "https://code.claude.com/docs/en/goal",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:headless",
+   "title": "Run Claude Code programmatically",
+   "url": "https://code.claude.com/docs/en/headless",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:hooks",
+   "title": "Hooks reference",
+   "url": "https://code.claude.com/docs/en/hooks",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "hooks"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:hooks-guide",
+   "title": "Automate actions with hooks",
+   "url": "https://code.claude.com/docs/en/hooks-guide",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "hooks"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:how-claude-code-works",
+   "title": "How Claude Code works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:large-codebases",
+   "title": "Set up Claude Code in a monorepo or large codebase",
+   "url": "https://code.claude.com/docs/en/large-codebases",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:managed-mcp",
+   "title": "Control MCP server access for your organization",
+   "url": "https://code.claude.com/docs/en/managed-mcp",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "mcp",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:managed-settings",
+   "title": "Deploy managed settings",
+   "url": "https://code.claude.com/docs/en/managed-settings",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands",
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:mcp",
+   "title": "Connect Claude Code to tools via MCP",
+   "url": "https://code.claude.com/docs/en/mcp",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:mcp-quickstart",
+   "title": "Connect to MCP servers",
+   "url": "https://code.claude.com/docs/en/mcp-quickstart",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:memory",
+   "title": "How Claude remembers your project",
+   "url": "https://code.claude.com/docs/en/memory",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:model-config",
+   "title": "Model configuration",
+   "url": "https://code.claude.com/docs/en/model-config",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:monitoring-usage",
+   "title": "Monitoring",
+   "url": "https://code.claude.com/docs/en/monitoring-usage",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:output-styles",
+   "title": "Output styles",
+   "url": "https://code.claude.com/docs/en/output-styles",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:permission-modes",
+   "title": "Choose a permission mode",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:permissions",
+   "title": "Configure permissions",
+   "url": "https://code.claude.com/docs/en/permissions",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugin-evals",
+   "title": "Test plugins with evals",
+   "url": "https://code.claude.com/docs/en/plugin-evals",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands",
+    "evals"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/create-marketplace",
+   "title": "Create a marketplace",
+   "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/manifest-reference",
+   "title": "Plugin manifest reference",
+   "url": "https://code.claude.com/docs/en/plugins/manifest-reference",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/marketplace-reference",
+   "title": "Marketplace reference",
+   "url": "https://code.claude.com/docs/en/plugins/marketplace-reference",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/org",
+   "title": "Manage Claude Code plugins for your organization",
+   "url": "https://code.claude.com/docs/en/plugins/org",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/overview",
+   "title": "Plugins overview",
+   "url": "https://code.claude.com/docs/en/plugins/overview",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:plugins/troubleshooting",
+   "title": "Troubleshoot plugins",
+   "url": "https://code.claude.com/docs/en/plugins/troubleshooting",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands",
+    "debugging"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:prompt-caching",
+   "title": "How Claude Code uses prompt caching",
+   "url": "https://code.claude.com/docs/en/prompt-caching",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "cost"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:routines",
+   "title": "Automate work with scheduled tasks",
+   "url": "https://code.claude.com/docs/en/routines",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:sandboxing",
+   "title": "Configure the sandboxed Bash tool",
+   "url": "https://code.claude.com/docs/en/sandboxing",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:scheduled-tasks",
+   "title": "Run prompts on a schedule",
+   "url": "https://code.claude.com/docs/en/scheduled-tasks",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "automation"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:security",
+   "title": "Security",
+   "url": "https://code.claude.com/docs/en/security",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:security-guidance",
+   "title": "Catch security issues as Claude writes code",
+   "url": "https://code.claude.com/docs/en/security-guidance",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:sessions",
+   "title": "Manage sessions",
+   "url": "https://code.claude.com/docs/en/sessions",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:settings",
+   "title": "Settings files and precedence",
+   "url": "https://code.claude.com/docs/en/settings",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "api",
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:settings-reference",
+   "title": "All settings",
+   "url": "https://code.claude.com/docs/en/settings-reference",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "commands"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:skills",
+   "title": "Extend Claude with skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:sub-agents",
+   "title": "Create custom subagents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:workflows",
+   "title": "Orchestrate subagents at scale with dynamic workflows",
+   "url": "https://code.claude.com/docs/en/workflows",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cc:worktrees",
+   "title": "Run parallel sessions with worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "publisher": "Anthropic",
+   "kind": "docs",
+   "topics": [
+    "context",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "course:claude-code-in-action",
+   "title": "Claude Code in Action",
+   "url": "https://anthropic.skilljar.com/claude-code-in-action",
+   "publisher": "Anthropic Academy",
+   "kind": "course",
+   "topics": [
+    "context",
+    "hooks",
+    "mcp",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "course:introduction-to-model-context-protocol",
+   "title": "Introduction to Model Context Protocol",
+   "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+   "publisher": "Anthropic Academy",
+   "kind": "course",
+   "topics": [
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "course:introduction-to-subagents",
+   "title": "Introduction to Subagents",
+   "url": "https://anthropic.skilljar.com/introduction-to-subagents",
+   "publisher": "Anthropic Academy",
+   "kind": "course",
+   "topics": [
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "course:model-context-protocol-advanced-topics",
+   "title": "Model Context Protocol: Advanced Topics",
+   "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics",
+   "publisher": "Anthropic Academy",
+   "kind": "course",
+   "topics": [
+    "mcp"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:advanced-tool-use",
+   "title": "Introducing advanced tool use on the Claude Developer Platform",
+   "url": "https://www.anthropic.com/research/advanced-tool-use",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "mcp",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:april-23-postmortem",
+   "title": "An update on recent Claude Code quality reports",
+   "url": "https://www.anthropic.com/research/april-23-postmortem",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "cost",
+    "prompting",
+    "quality",
+    "security"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:building-c-compiler",
+   "title": "Building a C compiler with a team of parallel Claudes",
+   "url": "https://www.anthropic.com/research/building-c-compiler",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "evals",
+    "harness",
+    "quality",
+    "subagents",
+    "team"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:building-effective-agents",
+   "title": "Building effective agents",
+   "url": "https://www.anthropic.com/research/building-effective-agents",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "evals",
+    "mcp",
+    "prompting",
+    "subagents",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:claude-code-auto-mode",
+   "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+   "url": "https://www.anthropic.com/research/claude-code-auto-mode",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "cost",
+    "mcp",
+    "permissions",
+    "prompting",
+    "security",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:claude-code-best-practices",
+   "title": "Claude Code: Best practices for agentic coding",
+   "url": "https://www.anthropic.com/research/claude-code-best-practices",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "api",
+    "architecture",
+    "automation",
+    "commands",
+    "context",
+    "mcp",
+    "quality",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:claude-code-sandboxing",
+   "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
+   "url": "https://www.anthropic.com/research/claude-code-sandboxing",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "permissions",
+    "prompting",
+    "security",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:code-execution-with-mcp",
+   "title": "Code execution with MCP: Building more efficient agents",
+   "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "context",
+    "cost",
+    "mcp",
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:components-of-agent-memory",
+   "title": "The components of agent memory",
+   "url": "https://www.anthropic.com/research/components-of-agent-memory",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "context",
+    "workflow"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:contextual-retrieval",
+   "title": "Introducing Contextual Retrieval",
+   "url": "https://www.anthropic.com/research/contextual-retrieval",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "context",
+    "cost",
+    "evals",
+    "prompting"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:demystifying-evals-for-ai-agents",
+   "title": "Demystifying evals for AI agents",
+   "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "api",
+    "cost",
+    "evals",
+    "harness",
+    "knowledge-work"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:effective-context-engineering-for-ai-agents",
+   "title": "Effective context engineering for AI agents",
+   "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "context",
+    "evals",
+    "prompting"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:effective-harnesses-for-long-running-agents",
+   "title": "Effective harnesses for long-running agents",
+   "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "harness",
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:equipping-agents-for-the-real-world-with-agent-skills",
+   "title": "Equipping agents for the real world with Agent Skills",
+   "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "context",
+    "evals",
+    "security",
+    "skills"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:harness-design-long-running-apps",
+   "title": "Harness design for long-running application development",
+   "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "harness",
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:how-we-contain-claude",
+   "title": "How we contain Claude across products",
+   "url": "https://www.anthropic.com/research/how-we-contain-claude",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "knowledge-work",
+    "permissions"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:infrastructure-noise",
+   "title": "Quantifying infrastructure noise in agentic coding evals",
+   "url": "https://www.anthropic.com/research/infrastructure-noise",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "evals"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:migrating-api-to-rust",
+   "title": "Migrating our Messages API to Rust",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "api",
+    "architecture",
+    "automation",
+    "context",
+    "quality"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:multi-agent-research-system",
+   "title": "How we built our multi-agent research system",
+   "url": "https://www.anthropic.com/research/multi-agent-research-system",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "evals",
+    "knowledge-work",
+    "prompting",
+    "security",
+    "subagents"
+   ],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "eng:writing-tools-for-agents",
+   "title": "Writing effective tools for agents — with agents",
+   "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+   "publisher": "Anthropic",
+   "kind": "engineering",
+   "topics": [
+    "automation",
+    "context",
+    "cost",
+    "evals",
+    "mcp",
+    "prompting"
+   ],
+   "last_verified": "2026-12-06"
+  }
+ ]
+}

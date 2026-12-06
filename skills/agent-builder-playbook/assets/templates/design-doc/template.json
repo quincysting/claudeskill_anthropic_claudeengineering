@@ -1,0 +1,14 @@
+{
+  "description": "A one-page design record for an agent change, in the same shape as the scenario cards",
+  "files": [
+    {"src": "design.md.tmpl", "dst": "docs/agent-design.md"}
+  ],
+  "variables": {
+    "title": {
+      "default": "Agent design",
+      "pattern": "[^\\r\\n<>]{2,120}",
+      "help": "a short title for the change"
+    }
+  },
+  "next_steps": "1. Fill in each section; keep each to a few lines.\n2. Cite the official pages behind the design (python scripts/cite.py <card id>), not memory.\n3. Write the Verify section before building: it is how you will know the design works."
+}

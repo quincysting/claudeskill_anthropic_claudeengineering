@@ -1,0 +1,1291 @@
+{
+ "version": 1,
+ "cards": [
+  {
+   "id": "S01",
+   "slug": "onboard-existing-repo",
+   "title": "Onboard Claude Code to an existing repository",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S02",
+   "slug": "follow-team-conventions",
+   "title": "Make Claude follow team conventions reliably (advice versus enforcement)",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S03",
+   "slug": "domain-vocabulary",
+   "title": "Give the agent a shared domain vocabulary",
+   "audience": "both"
+  },
+  {
+   "id": "S04",
+   "slug": "monorepo-large-codebase",
+   "title": "Set up a monorepo or large codebase",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S05",
+   "slug": "long-session-context",
+   "title": "Keep context healthy in long sessions",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S06",
+   "slug": "plan-before-code",
+   "title": "Plan before code",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S07",
+   "slug": "verification-loop",
+   "title": "Give Claude a check to run",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S08",
+   "slug": "hook-hard-rule",
+   "title": "Enforce a hard rule with a hook",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S09",
+   "slug": "package-workflow-skill",
+   "title": "Package a repeatable workflow as a skill, and test its triggering",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S10",
+   "slug": "choose-extension-point",
+   "title": "Choose the right extension point",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S11",
+   "slug": "parallel-work",
+   "title": "Run work in parallel",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S12",
+   "slug": "mcp-internal-systems",
+   "title": "Connect Claude Code to internal systems with MCP, safely",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S13",
+   "slug": "permissions-sandbox-secrets",
+   "title": "Lock down permissions, sandboxing and secrets; when to use auto mode",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S14",
+   "slug": "ci-cd-automation",
+   "title": "Run Claude Code in CI/CD and automate code review",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S15",
+   "slug": "team-shared-setup",
+   "title": "Share one setup across a team",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S16",
+   "slug": "debug-configuration",
+   "title": "Debug configuration that does not take effect",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S17",
+   "slug": "claude-code-cost-models",
+   "title": "Control cost and choose models and effort in Claude Code",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S18",
+   "slug": "large-migration",
+   "title": "Run a large migration or legacy modernisation with agents",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S19",
+   "slug": "review-quality-gates",
+   "title": "Review AI-written code and set quality gates",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S20",
+   "slug": "memory-across-sessions",
+   "title": "Give Claude memory across sessions",
+   "audience": "claude-code"
+  },
+  {
+   "id": "S21",
+   "slug": "workflow-or-agent",
+   "title": "Decide workflow versus agent and pick a pattern",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S22",
+   "slug": "tool-design",
+   "title": "Design tools an agent can use well",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S23",
+   "slug": "mcp-server",
+   "title": "Build an MCP server for your data",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S24",
+   "slug": "long-running-harness",
+   "title": "Build a harness for a long-running agent",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S25",
+   "slug": "orchestrator-workers",
+   "title": "Build an orchestrator-worker or research system",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S26",
+   "slug": "agent-context",
+   "title": "Engineer context for an agent",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S27",
+   "slug": "knowledge-grounding",
+   "title": "Ground an agent in a knowledge base",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S28",
+   "slug": "structured-output",
+   "title": "Get reliable structured output",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S29",
+   "slug": "human-escalation",
+   "title": "Escalate to humans and add approvals",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S30",
+   "slug": "evaluate-agent",
+   "title": "Evaluate an agent",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S31",
+   "slug": "prompt-injection-guardrails",
+   "title": "Defend against prompt injection and add guardrails",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S32",
+   "slug": "cost-latency",
+   "title": "Cut cost and latency",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S33",
+   "slug": "agent-sdk",
+   "title": "Build a custom agent on the Claude Agent SDK",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S34",
+   "slug": "api-skills",
+   "title": "Give an API agent skills",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S35",
+   "slug": "observe-production",
+   "title": "Observe and debug an agent in production",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S36",
+   "slug": "error-propagation",
+   "title": "Propagate errors across agents without losing work",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S37",
+   "slug": "provenance-citations",
+   "title": "Preserve provenance and cite sources",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S38",
+   "slug": "model-and-effort",
+   "title": "Choose a model and effort level for each step",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S39",
+   "slug": "messages-api-tool-loop",
+   "title": "Write the tool-use loop on the Messages API",
+   "audience": "agent-builder"
+  },
+  {
+   "id": "S40",
+   "slug": "agent-system-prompt",
+   "title": "Write the system prompt and instructions for an agent",
+   "audience": "agent-builder"
+  }
+ ],
+ "objectives": [
+  {
+   "id": "CCAR-F 1.1",
+   "text": "Design and implement agentic loops for autonomous task execution",
+   "cards": [
+    "S21",
+    "S24",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.2",
+   "text": "Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "cards": [
+    "S11",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.3",
+   "text": "Configure subagent invocation, context passing, and spawning",
+   "cards": [
+    "S11",
+    "S25",
+    "S33"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.4",
+   "text": "Implement multi-step workflows with enforcement and handoff patterns",
+   "cards": [
+    "S08",
+    "S21",
+    "S24"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.5",
+   "text": "Apply Agent SDK hooks for tool call interception and data normalization",
+   "cards": [
+    "S08",
+    "S33"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.6",
+   "text": "Design task decomposition strategies for complex workflows",
+   "cards": [
+    "S06",
+    "S21",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 1.7",
+   "text": "Manage session state, resumption, and forking",
+   "cards": [
+    "S20",
+    "S24",
+    "S33"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 2.1",
+   "text": "Design effective tool interfaces with clear descriptions and boundaries",
+   "cards": [
+    "S22"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 2.2",
+   "text": "Implement structured error responses for MCP tools",
+   "cards": [
+    "S22",
+    "S23",
+    "S36"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 2.3",
+   "text": "Distribute tools appropriately across agents and configure tool choice",
+   "cards": [
+    "S22",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 2.4",
+   "text": "Integrate MCP servers into Claude Code and agent workflows",
+   "cards": [
+    "S12",
+    "S23"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 2.5",
+   "text": "Select and apply built-in tools (Read, Write, Edit, Bash, Grep,",
+   "cards": [
+    "S04",
+    "S33"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.1",
+   "text": "Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "cards": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.2",
+   "text": "Create and configure custom slash commands and skills",
+   "cards": [
+    "S09",
+    "S10"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.3",
+   "text": "Apply path-specific rules for conditional convention loading",
+   "cards": [
+    "S02",
+    "S04"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.4",
+   "text": "Determine when to use plan mode vs direct execution",
+   "cards": [
+    "S06"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.5",
+   "text": "Apply iterative refinement techniques for progressive improvement",
+   "cards": [
+    "S06",
+    "S07",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 3.6",
+   "text": "Integrate Claude Code into CI/CD pipelines",
+   "cards": [
+    "S14"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.1",
+   "text": "Design prompts with explicit criteria to improve precision and reduce false positives",
+   "cards": [
+    "S19",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.2",
+   "text": "Apply few-shot prompting to improve output consistency and quality",
+   "cards": [
+    "S28",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.3",
+   "text": "Enforce structured output using tool use and JSON schemas",
+   "cards": [
+    "S28"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.4",
+   "text": "Implement validation, retry, and feedback loops for extraction quality",
+   "cards": [
+    "S28"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.5",
+   "text": "Design efficient batch processing strategies",
+   "cards": [
+    "S32"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 4.6",
+   "text": "Design multi-instance and multi-pass review architectures",
+   "cards": [
+    "S19",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.1",
+   "text": "Manage conversation context to preserve critical information across long interactions",
+   "cards": [
+    "S05",
+    "S26"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.2",
+   "text": "Design effective escalation and ambiguity resolution patterns",
+   "cards": [
+    "S29"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.3",
+   "text": "Implement error propagation strategies across multi-agent systems",
+   "cards": [
+    "S36"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.4",
+   "text": "Manage context effectively in large codebase exploration",
+   "cards": [
+    "S04",
+    "S05"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.5",
+   "text": "Design human review workflows and confidence calibration",
+   "cards": [
+    "S19",
+    "S29"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-F 5.6",
+   "text": "Preserve information provenance and handle uncertainty in multi-source synthesis",
+   "cards": [
+    "S37"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.1",
+   "text": "Translate business problems into Claude-based AI solutions",
+   "cards": [
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.2",
+   "text": "Design end-to-end architectures (input → processing → output → feedback loops)",
+   "cards": [
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.3",
+   "text": "Select appropriate architectural patterns (workflow, agentic, augmented LLM)",
+   "cards": [
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.4",
+   "text": "Design multi-agent systems and orchestration strategies",
+   "cards": [
+    "S21",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.5",
+   "text": "Apply decomposition techniques for complex problem solving",
+   "cards": [
+    "S21",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 1.6",
+   "text": "Align solutions to business value pillars (efficiency, transformation, productivity, cost, performance SLAs)",
+   "cards": [],
+   "out_of_scope": "Aligning to business value pillars is business-case framing; no Claude-specific build guidance in the official sources."
+  },
+  {
+   "id": "CCAR-P 2.1",
+   "text": "Select appropriate Claude models based on trade-offs",
+   "cards": [
+    "S17",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 2.2",
+   "text": "Design system prompts, templates, and guardrails",
+   "cards": [
+    "S31",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 2.3",
+   "text": "Apply prompt engineering techniques (zero-shot, few-shot, chain-of-thought)",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 2.4",
+   "text": "Optimize context windows and manage token usage",
+   "cards": [
+    "S05",
+    "S26"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 2.5",
+   "text": "Implement prompt reuse strategies (caching, modular prompts, Skills)",
+   "cards": [
+    "S09",
+    "S32",
+    "S34"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.1",
+   "text": "Evaluate tool/agent configuration for capability bloat",
+   "cards": [
+    "S10",
+    "S22"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.2",
+   "text": "Analyze authentication and authorization requirements to identify security gaps",
+   "cards": [
+    "S12",
+    "S23",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.3",
+   "text": "Evaluate accuracy-latency trade-offs and justify configuration decisions",
+   "cards": [
+    "S32",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.4",
+   "text": "Analyze observability challenges and select monitoring strategies at scale",
+   "cards": [
+    "S35"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.5",
+   "text": "Design a RAG pipeline with appropriate chunking and indexing strategies",
+   "cards": [
+    "S27"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.6",
+   "text": "Apply retrieval strategies matched to data shape and query pattern",
+   "cards": [
+    "S26",
+    "S27"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.7",
+   "text": "Evaluate connection protocols and select the appropriate integration mechanism (MCP, API/CLI, agent-to-agent)",
+   "cards": [
+    "S10",
+    "S12",
+    "S23"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 3.8",
+   "text": "Evaluate progressive discovery vs. monolithic context strategy",
+   "cards": [
+    "S03",
+    "S09",
+    "S26",
+    "S34"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.1",
+   "text": "Define evaluation metrics (accuracy, latency, cost, safety, security)",
+   "cards": [
+    "S30"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.2",
+   "text": "Design evaluation datasets and test frameworks using mixed methodologies",
+   "cards": [
+    "S30"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.3",
+   "text": "Conduct A/B testing and iterative improvements",
+   "cards": [
+    "S30"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.4",
+   "text": "Diagnose system issues (prompt failure, hallucinations, model mismatch)",
+   "cards": [
+    "S35",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.5",
+   "text": "Optimize token usage, latency, and cost-performance trade-offs",
+   "cards": [
+    "S17",
+    "S32",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 4.6",
+   "text": "Monitor system performance using logging and observability tools",
+   "cards": [
+    "S35"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 5.1",
+   "text": "Implement guardrails and safety controls",
+   "cards": [
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 5.2",
+   "text": "Identify risks, limitations, and failure modes of LLM systems",
+   "cards": [
+    "S29",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 5.3",
+   "text": "Apply human-in-the-loop validation strategies",
+   "cards": [
+    "S29"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 5.4",
+   "text": "Ensure compliance with regulations (e.g., GDPR, HIPAA, FedRAMP)",
+   "cards": [
+    "S13",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 5.5",
+   "text": "Address ethical AI considerations (bias, fairness, transparency)",
+   "cards": [],
+   "out_of_scope": "Ethics, bias and fairness policy; no Claude-specific engineering guidance for this audience."
+  },
+  {
+   "id": "CCAR-P 6.1",
+   "text": "Conduct structured discovery and requirement gathering",
+   "cards": [],
+   "out_of_scope": "Client discovery and requirement workshops are consulting practice, not a build situation."
+  },
+  {
+   "id": "CCAR-P 6.2",
+   "text": "Communicate architectural decisions and trade-offs",
+   "cards": [
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 6.3",
+   "text": "Manage stakeholder feedback loops and expectation alignment (including SLAs)",
+   "cards": [],
+   "out_of_scope": "Stakeholder and SLA expectation management is consulting practice."
+  },
+  {
+   "id": "CCAR-P 6.4",
+   "text": "Document architectures and provide implementation guidance",
+   "cards": [
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 6.5",
+   "text": "Support lifecycle phases (discovery, design, handoff, monitoring, iteration)",
+   "cards": [
+    "S21",
+    "S35"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 7.1",
+   "text": "Configure Claude tools and environments for teams (e.g., Claude Code)",
+   "cards": [
+    "S01",
+    "S15"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 7.2",
+   "text": "Improve developer workflows using AI-assisted tooling",
+   "cards": [
+    "S06",
+    "S07",
+    "S11"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAR-P 7.3",
+   "text": "Support debugging and operational issue resolution",
+   "cards": [
+    "S16",
+    "S35"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 1.1",
+   "text": "Agent Architecture: Principles, patterns, and tradeoffs of agent and workflow architecture, including the decision criteria for using a workflow versus an agent, the structure of manager/supervisor hierarchies, and the role of subagents in improving task execution.",
+   "cards": [
+    "S21",
+    "S25"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 1.2",
+   "text": "Agent Construction with Claude: Methods, tools, and platforms for constructing Claude agents, including the Claude Agent SDK, custom agent loops and harnesses, managed agent deployment models (self-hosted vs. Anthropic hosted), and hooks for deterministic actions.",
+   "cards": [
+    "S08",
+    "S24",
+    "S33",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 1.3",
+   "text": "Agent Patterns and Frameworks: Common agent design patterns (tool-use loops, sub-agents, memory, context-window management) and agentic abstraction frameworks (e.g., Strands, LangGraph, PydanticAI) for building agents and workflows for multi-step tasks.",
+   "cards": [
+    "S21",
+    "S25",
+    "S26"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 2.1",
+   "text": "Understanding Requirements: Functional and infrastructure requirements based on business requirements and solution architecture.",
+   "cards": [
+    "S06",
+    "S21"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 2.2",
+   "text": "Systems Life Cycle: Systems life cycle management concepts and frameworks used to develop, implement, operate, and maintain IT systems.",
+   "cards": [],
+   "out_of_scope": "Generic IT systems life-cycle frameworks with nothing Claude-specific."
+  },
+  {
+   "id": "CCDV-F 2.3",
+   "text": "Claude API Mechanics: Claude API behavior and mechanics, including messages, tools, streaming, vision, thinking, caching, invoking Claude through third-party vendors, Messages API data access patterns, batch API use, and tradeoffs between realtime and batch API selection.",
+   "cards": [
+    "S28",
+    "S32",
+    "S38",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 2.4",
+   "text": "Software Engineering Foundations: Core software engineering principles and practices, including REST APIs, JSON, asynchronous programming, version control, SDLC integration, code review, and small- and large-scale refactoring.",
+   "cards": [
+    "S14",
+    "S18",
+    "S19"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 2.5",
+   "text": "Claude Application Design: Design considerations for building Claude applications, including how Claude interprets instructions across interfaces (Claude Code, Desktop, claude.ai, API, SDKs), content boundaries, schema design, session hygiene, and plugin management.",
+   "cards": [
+    "S05",
+    "S28",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 2.6",
+   "text": "Configuration Management: Configuration management for Claude system components, including CLAUDE.md files, settings.json, model version pinning, prompt versioning, and plugin dependencies.",
+   "cards": [
+    "S01",
+    "S15",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 3.1",
+   "text": "Claude Code Operation: Claude Code core components (Rules, Skills, Commands, Agents, Agent Memory), features (session management, built-in and custom slash commands, headless mode, streaming mode, auto-mode), the CLAUDE.md hierarchy, repository initialization, and settings.json configuration.",
+   "cards": [
+    "S01",
+    "S10",
+    "S14"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 4.1",
+   "text": "Debugging and Error Handling: Debugging and error handling techniques for Claude applications, including error type identification, recovery strategy selection, trace analysis to identify failure modes, and problem origin isolation between the integration layer and model output.",
+   "cards": [
+    "S16",
+    "S35",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 5.1",
+   "text": "LLM Fundamentals: Basic understanding of LLMs (tokens, context windows, sampling, non-determinism, next-token generation), model options (fast mode, extended thinking, adaptive thinking, effort levels), and fundamental prompting techniques (zero-shot, single-shot, multi-shot).",
+   "cards": [
+    "S05",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 5.2",
+   "text": "Technical Fundamentals: Foundational technical concepts supporting AI application development, including basic engineering practices (integrating with SDKs that wrap REST APIs, websockets).",
+   "cards": [
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 5.3",
+   "text": "Model Selection and Tradeoffs: Claude model capabilities (Opus vs. Sonnet vs. Haiku use cases, adaptive thinking support), tradeoffs across quality/latency/cost parameters, and breaking behavior changes across model releases when selecting models for tasks.",
+   "cards": [
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 5.4",
+   "text": "Cost and Token Management: Token budgeting and cost management techniques for Claude applications, including token usage tracking, cost modeling, and caching techniques (prompt caching, cache check-pointing) for cost optimization.",
+   "cards": [
+    "S17",
+    "S32"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 6.1",
+   "text": "Context Engineering: Context and memory management techniques for Claude applications, including context window management, prevention of context drift and bloat (tool output pruning, compaction), and context isolation through subagents or multi-step agentic workflows.",
+   "cards": [
+    "S03",
+    "S05",
+    "S20",
+    "S26"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 6.2",
+   "text": "Prompt Engineering: Prompt engineering principles and methods (instruction clarity, few-shot examples, system versus user placement, output constraints, prompt and instruction placement across components, iterative refinement, prompt adjustment, input sanitization) when writing and iterating on prompts for Claude.",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 6.3",
+   "text": "Output Handling: Established patterns and techniques for producing, validating, and consuming Claude output, including structured output patterns, response validation, defensive parsing, and skepticism toward confident output.",
+   "cards": [
+    "S28"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 7.1",
+   "text": "AI Application Security: Data privacy and security best practices, including prompt injection awareness and mitigation, jailbreak defense, untrusted input handling, data leakage prevention, PII handling, and ensuring authentication, authorization, confidentiality, privacy, and integrity.",
+   "cards": [
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 7.2",
+   "text": "Guardrails and Safe Deployment: Safe and responsible deployment practices (content policy, guardrail layering) and secure-by-design principles (privacy, identity and access management, least privilege).",
+   "cards": [
+    "S13",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 7.3",
+   "text": "Claude Hooks: Leveraging hooks for guardrails and safety controls to prevent destructive actions within Claude applications.",
+   "cards": [
+    "S08"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 7.4",
+   "text": "Identity, Secrets, and Key Management: Managing secrets, credentials, and API keys across Claude development and production environments, including identity validation and authentication, access approval and level verification, and authorized access monitoring.",
+   "cards": [
+    "S13",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 8.1",
+   "text": "Tool Implementation: Tool implementation practices for Claude applications, including tool use and function calling, configuration for external system interaction, tool description writing, error handling, tool usage patterns (agentic harness dispatch, client-side vs. server-side tools, approval patterns), and tool set construction best practices.",
+   "cards": [
+    "S22",
+    "S29",
+    "S39"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 8.2",
+   "text": "MCP Server Development: MCP server development practices, including server authoring, deployment, integration with Claude applications, MCP resources, tools, and prompts, and communication patterns (stdio, sockets, client vs. server).",
+   "cards": [
+    "S23"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCDV-F 8.3",
+   "text": "Agentic Customization: Tradeoffs among built-in Tools, custom Tools, Skills, and MCPs for selecting and applying the appropriate approach for a given use case.",
+   "cards": [
+    "S10",
+    "S34"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 1.1",
+   "text": "Create effective prompts for business and technical tasks",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 1.2",
+   "text": "Apply task decomposition techniques to structure complex requests",
+   "cards": [
+    "S06"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 1.3",
+   "text": "Iterate prompts to improve output quality",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 1.4",
+   "text": "Adapt prompting strategies based on task type (analysis, research, drafting, brainstorming)",
+   "cards": [],
+   "out_of_scope": "Prompting for business task types (analysis, drafting, brainstorming) in Claude apps; business-user material."
+  },
+  {
+   "id": "CCAO-F 2.1",
+   "text": "Evaluate Claude-generated outputs for accuracy and completeness",
+   "cards": [
+    "S07",
+    "S19"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 2.2",
+   "text": "Identify hallucinations, inconsistencies, and biases in responses",
+   "cards": [
+    "S37"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 2.3",
+   "text": "Apply fact-checking and validation techniques",
+   "cards": [
+    "S37"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 2.4",
+   "text": "Determine when human review or additional verification is required",
+   "cards": [
+    "S29"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 2.5",
+   "text": "Edit, adapt, refine, and compare outputs for the intended audience",
+   "cards": [],
+   "out_of_scope": "Editing outputs for a business audience; a writing skill, not an engineering situation."
+  },
+  {
+   "id": "CCAO-F 2.6",
+   "text": "Organize and curate information and select appropriate output formats (artifacts, inline, structured data)",
+   "cards": [],
+   "out_of_scope": "Choosing artifacts or inline formats in Claude apps; app-user feature."
+  },
+  {
+   "id": "CCAO-F 3.1",
+   "text": "Select appropriate Claude product features (Projects, research mode, chat, artifacts)",
+   "cards": [],
+   "out_of_scope": "Choosing claude.ai product features (Projects, research mode, artifacts); business-user product guidance."
+  },
+  {
+   "id": "CCAO-F 3.2",
+   "text": "Differentiate between Claude model types (Haiku, Sonnet, Opus)",
+   "cards": [
+    "S17",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 3.3",
+   "text": "Align model selection with task requirements (cost, speed, quality)",
+   "cards": [
+    "S17",
+    "S38"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 3.4",
+   "text": "Understand and manage context limitations and memory considerations (when to restart, summarize, or persist)",
+   "cards": [
+    "S05",
+    "S20"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 4.1",
+   "text": "Apply Claude to analyze requirements and use cases",
+   "cards": [],
+   "out_of_scope": "Using Claude for business requirements and use-case analysis; business-user task."
+  },
+  {
+   "id": "CCAO-F 4.2",
+   "text": "Leverage Claude for research, planning, and process optimization",
+   "cards": [],
+   "out_of_scope": "Using Claude for research, planning and process optimisation in business work."
+  },
+  {
+   "id": "CCAO-F 4.3",
+   "text": "Use Claude to support solution design, development, and iteration",
+   "cards": [
+    "S06"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 4.4",
+   "text": "Integrate Claude into existing workflows to augment or redesign them",
+   "cards": [
+    "S14"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 4.5",
+   "text": "Communicate Claude's value and limitations to stakeholders",
+   "cards": [],
+   "out_of_scope": "Communicating Claude's value and limits to stakeholders; adoption communication."
+  },
+  {
+   "id": "CCAO-F 5.1",
+   "text": "Configure Claude Projects with instructions and knowledge sources",
+   "cards": [],
+   "out_of_scope": "Configuring Claude Projects in claude.ai; app-user configuration."
+  },
+  {
+   "id": "CCAO-F 5.2",
+   "text": "Manage uploaded knowledge and connectors (e.g., Google Drive, Gmail)",
+   "cards": [],
+   "out_of_scope": "Managing uploaded knowledge and app connectors (Drive, Gmail) as an end user."
+  },
+  {
+   "id": "CCAO-F 5.3",
+   "text": "Create effective system-level instructions",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 5.4",
+   "text": "Inform, maintain, and update Claude configurations, knowledge sources, and instructions",
+   "cards": [
+    "S01",
+    "S15"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 6.1",
+   "text": "Identify appropriate and inappropriate use cases",
+   "cards": [],
+   "out_of_scope": "Judging appropriate business use cases; organisational policy."
+  },
+  {
+   "id": "CCAO-F 6.2",
+   "text": "Apply data sensitivity, regulatory, and privacy considerations",
+   "cards": [
+    "S13",
+    "S31"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 6.3",
+   "text": "Follow organizational AI policies and governance standards",
+   "cards": [
+    "S15"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 6.4",
+   "text": "Understand the ethical implications of AI usage",
+   "cards": [],
+   "out_of_scope": "Ethical implications of AI use; policy, not engineering."
+  },
+  {
+   "id": "CCAO-F 7.1",
+   "text": "Identify, diagnose, and resolve issues with underperforming prompts or poor outputs",
+   "cards": [
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 7.2",
+   "text": "Adjust approach based on feedback and results",
+   "cards": [
+    "S07",
+    "S40"
+   ],
+   "out_of_scope": null
+  },
+  {
+   "id": "CCAO-F 7.3",
+   "text": "Optimize workflows for efficiency and effectiveness",
+   "cards": [],
+   "out_of_scope": "Optimising business workflows; business-user process work."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "verified_on": "2026-12-05",
+  "hook_events": ["PreToolUse", "PostToolUse", "UserPromptSubmit", "Stop", "SessionStart"],
+  "hook_handler_types": ["command", "prompt"],
+  "settings_keys": ["hooks", "permissions", "env", "model"],
+  "permission_rule_keys": ["allow", "ask", "deny", "defaultMode", "additionalDirectories"],
+  "skill_frontmatter": ["name", "description", "allowed-tools"],
+  "skill_limits": {"name_max": 64, "description_max": 1024},
+  "subagent_frontmatter": ["name", "description", "tools", "model"],
+  "subagent_frontmatter_required": ["name", "description"],
+  "memory_line_guidance": 200,
+  "docs": {"hook_events": "cc:hooks", "settings_keys": "cc:settings-reference", "skill_limits": "api:agents-and-tools/agent-skills/best-practices"}
+}

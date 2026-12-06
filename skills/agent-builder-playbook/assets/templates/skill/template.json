@@ -1,0 +1,25 @@
+{
+  "description": "A new Agent Skill: SKILL.md plus a references folder for detail loaded on demand",
+  "files": [
+    {"src": "SKILL.md.tmpl", "dst": "{{name}}/SKILL.md"},
+    {"src": "details.md.tmpl", "dst": "{{name}}/references/details.md"}
+  ],
+  "variables": {
+    "name": {
+      "default": "my-skill",
+      "pattern": "(?=.{1,64}\\Z)(?!.*(claude|anthropic))[a-z0-9]+(?:-[a-z0-9]+)*",
+      "help": "lowercase words joined by hyphens, at most 64 characters, without 'claude' or 'anthropic'"
+    },
+    "what": {
+      "default": "Describe in one sentence what this skill does",
+      "pattern": "[^\\r\\n\"\\\\<>]{3,500}",
+      "help": "one sentence in third person, no quotes, angle brackets or line breaks"
+    },
+    "when": {
+      "default": "the user asks for this kind of task",
+      "pattern": "[^\\r\\n\"\\\\<>]{3,400}",
+      "help": "the situations and words that should trigger the skill, no quotes or line breaks"
+    }
+  },
+  "next_steps": "1. Replace the placeholder sections in {{name}}/SKILL.md with the real workflow; keep the body under 500 lines.\n2. Make the description specific: what it does and when to use it, in third person (it is how Claude decides to load the skill).\n3. Put long detail in {{name}}/references/ and link it from SKILL.md, one level deep.\n4. Lint it: python scripts/check.py {{name}}\n5. Test triggering with a few real prompts, including near-misses that should not trigger it."
+}

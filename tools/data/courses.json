@@ -1,0 +1,14 @@
+{
+  "base_url": "https://anthropic.skilljar.com/",
+  "courses": [
+    {"slug": "claude-code-in-action", "title": "Claude Code in Action", "topics": ["workflow", "context", "hooks", "mcp"]},
+    {"slug": "introduction-to-agent-skills", "title": "Introduction to Agent Skills", "topics": ["skills"]},
+    {"slug": "introduction-to-subagents", "title": "Introduction to Subagents", "topics": ["subagents"]},
+    {"slug": "introduction-to-model-context-protocol", "title": "Introduction to Model Context Protocol", "topics": ["mcp"]},
+    {"slug": "model-context-protocol-advanced-topics", "title": "Model Context Protocol: Advanced Topics", "topics": ["mcp"]},
+    {"slug": "claude-with-the-anthropic-api", "title": "Building with the Claude API", "topics": ["api", "prompting", "evals"]},
+    {"slug": "ai-fluency-framework-foundations", "title": "AI Fluency: Framework & Foundations", "topics": ["prompting"]},
+    {"slug": "claude-101", "title": "Claude 101", "topics": ["knowledge-work"]},
+    {"slug": "introduction-to-claude-cowork", "title": "Introduction to Claude Cowork", "topics": ["knowledge-work"]}
+  ]
+}

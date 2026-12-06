@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "generated": "2026-12-05",
+  "sources": [
+    {
+      "id": "cc:hooks-guide",
+      "title": "Automate actions with hooks",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "publisher": "Anthropic",
+      "kind": "docs",
+      "topics": ["hooks"],
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "eng:building-effective-agents",
+      "title": "Building effective agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "publisher": "Anthropic",
+      "kind": "engineering",
+      "topics": ["harness", "subagents"],
+      "last_verified": "2026-12-05"
+    }
+  ]
+}

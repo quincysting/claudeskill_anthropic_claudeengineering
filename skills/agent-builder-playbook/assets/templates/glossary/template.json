@@ -1,0 +1,14 @@
+{
+  "description": "A domain glossary (one meaning per term) the agent loads, with banned synonyms check.py can find in code",
+  "files": [
+    {"src": "glossary.md.tmpl", "dst": "docs/glossary.md"}
+  ],
+  "variables": {
+    "domain": {
+      "default": "this product",
+      "pattern": "[^\\r\\n|<>]{2,100}",
+      "help": "the business area the glossary covers, for example billing"
+    }
+  },
+  "next_steps": "1. Replace the example row with real terms; start with the ten terms the agent most often gets wrong.\n2. Load it where the agent reads: add the line @docs/glossary.md to CLAUDE.md, or put the file in a skill's references folder if only some tasks need it.\n3. Find drift between words and code: python scripts/check.py docs/glossary.md --code src\n4. One glossary per bounded context: if a term means two things in two parts of the business, give each part its own glossary."
+}

@@ -1,0 +1,14 @@
+{
+  "description": "A permissions baseline: deny reads of secret files, allow the test command",
+  "files": [
+    {"src": "settings.snippet.json.tmpl", "dst": ".claude/settings.permissions.snippet.json"}
+  ],
+  "variables": {
+    "test_command": {
+      "default": "npm test",
+      "pattern": "[A-Za-z0-9_.:/ *=-]{1,200}",
+      "help": "the command Claude may run without asking, for example npm test or pytest"
+    }
+  },
+  "next_steps": "1. Merge .claude/settings.permissions.snippet.json into .claude/settings.json.\n2. Add a Read deny rule for every other secret location in this repository.\n3. Read and Edit deny rules cover Claude's file tools and the file commands Claude Code can analyze in Bash, such as cat or a redirect. A command that reads files without naming them (grep -r, a script) can still get through, so if secrets must stay unreadable, also turn on the sandbox (https://code.claude.com/docs/en/sandboxing).\n4. Lint: python scripts/check.py .claude"
+}

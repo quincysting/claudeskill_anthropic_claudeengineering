@@ -1,0 +1,20 @@
+{
+  "description": "A PreToolUse hook that blocks edits to protected paths (always enforced, unlike a memory-file rule)",
+  "files": [
+    {"src": "protect_paths.py.tmpl", "dst": ".claude/hooks/protect_paths.py"},
+    {"src": "settings.snippet.json.tmpl", "dst": ".claude/settings.protect-paths.snippet.json"}
+  ],
+  "variables": {
+    "paths": {
+      "default": "generated/**",
+      "pattern": "[A-Za-z0-9_.*?/\\[\\]!, -]{1,500}",
+      "help": "comma-separated globs relative to the project root, for example generated/**, *.lock, migrations/**"
+    },
+    "python": {
+      "default": "python3",
+      "pattern": "[A-Za-z0-9_.:/\\\\-]{1,200}",
+      "help": "the Python interpreter Claude Code should run; on Windows usually python or py"
+    }
+  },
+  "next_steps": "1. Merge .claude/settings.protect-paths.snippet.json into .claude/settings.json (keep the hooks you already have).\n2. The snippet sets onFailure to block (Claude Code v2.1.295 or later): if the hook cannot start or crashes, the edit is refused rather than let through. On Windows, set \"command\" to python or py (or rerun with --set python=python).\n3. Protected patterns: {{paths}}. Edit PROTECTED in .claude/hooks/protect_paths.py to change them.\n4. Check it: ask Claude to edit a protected file; the edit should be refused with the hook's message.\n5. Lint: python scripts/check.py .claude"
+}

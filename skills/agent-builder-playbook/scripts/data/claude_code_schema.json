@@ -1,0 +1,847 @@
+{
+  "verified_on": "2026-12-05",
+  "hook_events": [
+    "SessionStart",
+    "Setup",
+    "UserPromptSubmit",
+    "UserPromptExpansion",
+    "PreSkillShellCommand",
+    "PreToolUse",
+    "PermissionRequest",
+    "PermissionDenied",
+    "PostToolUse",
+    "PostToolUseFailure",
+    "PostToolBatch",
+    "Notification",
+    "MessageDisplay",
+    "SubagentStart",
+    "SubagentStop",
+    "TaskCreated",
+    "TaskCompleted",
+    "Stop",
+    "StopFailure",
+    "TeammateIdle",
+    "InstructionsLoaded",
+    "ConfigChange",
+    "CwdChanged",
+    "DirectoryAdded",
+    "FileChanged",
+    "WorktreeCreate",
+    "WorktreeRemove",
+    "PreCompact",
+    "PostCompact",
+    "PreModelSwitch",
+    "PostModelSwitch",
+    "Elicitation",
+    "ElicitationResult",
+    "SessionEnd"
+  ],
+  "hook_handler_types": [
+    "command",
+    "http",
+    "mcp_tool",
+    "prompt",
+    "agent"
+  ],
+  "hook_exit_codes": {
+    "0": "Success: Claude Code applies any JSON output printed on stdout, and the action goes ahead unless those fields block or deny it.",
+    "2": "Blocking error: on events that can block, Claude Code stops the action and uses stderr as the reason.",
+    "other": "Non-blocking error: the action proceeds unless the hook sets onFailure to \"block\"."
+  },
+  "hook_matcher_events": [
+    "PreToolUse",
+    "PostToolUse",
+    "PostToolUseFailure",
+    "PermissionRequest",
+    "PermissionDenied",
+    "SessionStart",
+    "Setup",
+    "SessionEnd",
+    "Notification",
+    "SubagentStart",
+    "SubagentStop",
+    "PreCompact",
+    "PostCompact",
+    "PreModelSwitch",
+    "PostModelSwitch",
+    "ConfigChange",
+    "DirectoryAdded",
+    "FileChanged",
+    "StopFailure",
+    "InstructionsLoaded",
+    "UserPromptExpansion",
+    "PreSkillShellCommand",
+    "Elicitation",
+    "ElicitationResult"
+  ],
+  "hook_config_shape": "The top-level \"hooks\" object in settings.json maps a hook event name (such as \"PreToolUse\") to an array of matcher groups. Each matcher group has an optional \"matcher\" string (omitted, \"\" or \"*\" matches all; ignored on events without matcher support) and a \"hooks\" array of hook handlers. Each handler requires \"type\" (\"command\", \"http\", \"mcp_tool\", \"prompt\" or \"agent\") and may set the common fields \"if\" (one permission rule, tool events and PreSkillShellCommand only), \"timeout\" (seconds), \"statusMessage\" and \"once\" (honored only in skill frontmatter). Command handlers add \"command\" (required), \"args\", \"async\", \"asyncRewake\", \"shell\" and \"onFailure\"; HTTP handlers add \"url\" (required), \"headers\", \"allowedEnvVars\" and \"onFailure\"; mcp_tool handlers add \"server\" and \"tool\" (required), \"input\" and \"onFailure\"; prompt and agent handlers add \"prompt\" (required) and \"model\", and prompt handlers also accept \"continueOnBlock\". A plugin's hooks/hooks.json uses the same \"hooks\" object with an optional top-level \"description\"; skill and subagent frontmatter use the same shape in YAML under \"hooks\".",
+  "hook_input_fields": {
+    "common": [
+      "session_id",
+      "prompt_id",
+      "transcript_path",
+      "cwd",
+      "scratchpad_dir",
+      "permission_mode",
+      "effort",
+      "hook_event_name",
+      "agent_id",
+      "agent_type"
+    ],
+    "SessionStart": [
+      "source",
+      "model",
+      "agent_type",
+      "session_title",
+      "seconds_since_last_response",
+      "context_tokens",
+      "prompt_cache_likely_expired",
+      "estimated_cache_write_usd"
+    ],
+    "Setup": [
+      "trigger"
+    ],
+    "InstructionsLoaded": [
+      "file_path",
+      "memory_type",
+      "load_reason",
+      "globs",
+      "trigger_file_path",
+      "parent_file_path"
+    ],
+    "UserPromptSubmit": [
+      "prompt",
+      "session_title"
+    ],
+    "UserPromptExpansion": [
+      "expansion_type",
+      "command_name",
+      "command_args",
+      "command_source",
+      "prompt"
+    ],
+    "PreSkillShellCommand": [
+      "tool_name",
+      "tool_input",
+      "tool_input.command",
+      "tool_use_id",
+      "command_name",
+      "command_source",
+      "invoked_by"
+    ],
+    "MessageDisplay": [
+      "turn_id",
+      "message_id",
+      "index",
+      "final",
+      "delta"
+    ],
+    "PreToolUse": [
+      "tool_name",
+      "tool_input",
+      "tool_use_id",
+      "mcp_server"
+    ],
+    "PermissionRequest": [
+      "tool_name",
+      "tool_input",
+      "mcp_server",
+      "permission_suggestions"
+    ],
+    "PostToolUse": [
+      "tool_name",
+      "tool_input",
+      "tool_use_id",
+      "tool_response",
+      "duration_ms",
+      "mcp_server"
+    ],
+    "PostToolUseFailure": [
+      "tool_name",
+      "tool_input",
+      "tool_use_id",
+      "error",
+      "is_interrupt",
+      "duration_ms",
+      "mcp_server"
+    ],
+    "PostToolBatch": [
+      "tool_calls"
+    ],
+    "PermissionDenied": [
+      "tool_name",
+      "tool_input",
+      "tool_use_id",
+      "reason",
+      "mcp_server"
+    ],
+    "Notification": [
+      "message",
+      "title",
+      "notification_type"
+    ],
+    "SubagentStart": [
+      "agent_id",
+      "agent_type"
+    ],
+    "SubagentStop": [
+      "stop_hook_active",
+      "agent_id",
+      "agent_type",
+      "agent_transcript_path",
+      "last_assistant_message",
+      "background_tasks",
+      "session_crons"
+    ],
+    "TaskCreated": [
+      "task_id",
+      "task_subject",
+      "task_description",
+      "teammate_name",
+      "team_name"
+    ],
+    "TaskCompleted": [
+      "task_id",
+      "task_subject",
+      "task_description",
+      "teammate_name",
+      "team_name"
+    ],
+    "Stop": [
+      "stop_hook_active",
+      "last_assistant_message",
+      "background_tasks",
+      "session_crons"
+    ],
+    "StopFailure": [
+      "error",
+      "error_details",
+      "last_assistant_message"
+    ],
+    "TeammateIdle": [
+      "teammate_name",
+      "team_name"
+    ],
+    "ConfigChange": [
+      "source",
+      "file_path"
+    ],
+    "CwdChanged": [
+      "old_cwd",
+      "new_cwd"
+    ],
+    "DirectoryAdded": [
+      "directory",
+      "source"
+    ],
+    "FileChanged": [
+      "file_path",
+      "event"
+    ],
+    "WorktreeCreate": [
+      "name"
+    ],
+    "WorktreeRemove": [
+      "worktree_path"
+    ],
+    "PreCompact": [
+      "trigger",
+      "custom_instructions"
+    ],
+    "PostCompact": [
+      "trigger",
+      "compact_summary"
+    ],
+    "PreModelSwitch": [
+      "from_model",
+      "to_model",
+      "requested_model",
+      "source",
+      "context_tokens",
+      "prompt_cache_warm",
+      "cache_ttl",
+      "estimated_cache_write_usd",
+      "pricing"
+    ],
+    "PostModelSwitch": [
+      "from_model",
+      "to_model",
+      "requested_model",
+      "source",
+      "context_tokens",
+      "prompt_cache_warm",
+      "cache_ttl",
+      "estimated_cache_write_usd",
+      "pricing"
+    ],
+    "SessionEnd": [
+      "reason"
+    ],
+    "Elicitation": [
+      "mcp_server_name",
+      "message",
+      "mode",
+      "url",
+      "elicitation_id",
+      "requested_schema"
+    ],
+    "ElicitationResult": [
+      "mcp_server_name",
+      "action",
+      "mode",
+      "elicitation_id",
+      "content"
+    ]
+  },
+  "hook_json_output_fields": {
+    "common": [
+      "continue",
+      "stopReason",
+      "suppressOutput",
+      "systemMessage",
+      "terminalSequence",
+      "hookSpecificOutput",
+      "hookSpecificOutput.hookEventName"
+    ],
+    "SessionStart": [
+      "hookSpecificOutput.additionalContext",
+      "hookSpecificOutput.initialUserMessage",
+      "hookSpecificOutput.sessionTitle",
+      "hookSpecificOutput.watchPaths",
+      "hookSpecificOutput.reloadSkills"
+    ],
+    "UserPromptSubmit": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext",
+      "hookSpecificOutput.sessionTitle",
+      "hookSpecificOutput.suppressOriginalPrompt"
+    ],
+    "UserPromptExpansion": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext"
+    ],
+    "PreSkillShellCommand": [
+      "hookSpecificOutput.permissionDecision",
+      "hookSpecificOutput.permissionDecisionReason",
+      "decision",
+      "reason"
+    ],
+    "MessageDisplay": [
+      "hookSpecificOutput.displayContent"
+    ],
+    "PreToolUse": [
+      "hookSpecificOutput.permissionDecision",
+      "hookSpecificOutput.permissionDecisionReason",
+      "hookSpecificOutput.updatedInput",
+      "hookSpecificOutput.additionalContext"
+    ],
+    "PermissionRequest": [
+      "hookSpecificOutput.decision.behavior",
+      "hookSpecificOutput.decision.updatedInput",
+      "hookSpecificOutput.decision.updatedPermissions",
+      "hookSpecificOutput.decision.message",
+      "hookSpecificOutput.decision.interrupt"
+    ],
+    "PermissionDenied": [
+      "hookSpecificOutput.retry"
+    ],
+    "PostToolUse": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext",
+      "hookSpecificOutput.classifierContext",
+      "hookSpecificOutput.updatedToolOutput",
+      "hookSpecificOutput.updatedMCPToolOutput"
+    ],
+    "PostToolUseFailure": [
+      "hookSpecificOutput.additionalContext"
+    ],
+    "PostToolBatch": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext"
+    ],
+    "SubagentStart": [
+      "hookSpecificOutput.additionalContext"
+    ],
+    "SubagentStop": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext"
+    ],
+    "Stop": [
+      "decision",
+      "reason",
+      "hookSpecificOutput.additionalContext"
+    ],
+    "TaskCreated": [
+      "decision",
+      "reason"
+    ],
+    "TaskCompleted": [
+      "decision",
+      "reason"
+    ],
+    "TeammateIdle": [
+      "decision",
+      "reason"
+    ],
+    "ConfigChange": [
+      "decision",
+      "reason"
+    ],
+    "PreCompact": [
+      "decision",
+      "reason"
+    ],
+    "CwdChanged": [
+      "watchPaths"
+    ],
+    "FileChanged": [
+      "watchPaths"
+    ],
+    "WorktreeCreate": [
+      "hookSpecificOutput.worktreePath"
+    ],
+    "PreModelSwitch": [
+      "decision",
+      "hookSpecificOutput.permissionDecision",
+      "hookSpecificOutput.permissionDecisionReason"
+    ],
+    "PostModelSwitch": [
+      "hookSpecificOutput.additionalContext"
+    ],
+    "Elicitation": [
+      "decision",
+      "hookSpecificOutput.action",
+      "hookSpecificOutput.content"
+    ],
+    "ElicitationResult": [
+      "decision",
+      "hookSpecificOutput.action",
+      "hookSpecificOutput.content"
+    ],
+    "prompt_agent_hook_response": [
+      "ok",
+      "reason",
+      "impossible"
+    ]
+  },
+  "permission_modes": [
+    "default",
+    "acceptEdits",
+    "plan",
+    "auto",
+    "dontAsk",
+    "bypassPermissions",
+    "manual"
+  ],
+  "permission_rule_syntax": "Rules are `Tool` or `Tool(specifier)`; `Tool` and `Tool(*)` match every use of the tool. Bash/PowerShell: command pattern where `*` matches any text, e.g. `Bash(npm run *)`; a trailing ` *` also matches the bare command and `Bash(ls:*)` is equivalent to `Bash(ls *)`. Read/Edit: gitignore-style paths, `//path` absolute, `~/path` home, `/path` relative to the settings source, `path` or `./path` relative to the current directory, e.g. `Read(./.env)`, `Edit(/src/**/*.ts)`. WebFetch: `WebFetch(domain:example.com)`, `WebFetch(domain:*.example.com)`. MCP: `mcp__<server>`, `mcp__<server>__*`, `mcp__<server>__<tool>` (no specifier on MCP allow rules). Subagents: `Agent(AgentName)`. Cd: `Cd(<path-pattern>)`. Deny and ask rules can match one top-level input parameter with `Tool(param:value)`, e.g. `Agent(model:opus)`, `Skill(skill:<name>)`; deny and ask also accept tool-name globs such as `*` and `mcp__*`, while allow globs need a literal `mcp__<server>__` prefix. Evaluation order: deny, then ask, then allow.",
+  "permission_rule_keys": [
+    "allow",
+    "ask",
+    "deny",
+    "additionalDirectories",
+    "defaultMode",
+    "disableBypassPermissionsMode",
+    "disableAutoMode",
+    "blockReadsOutsideWorkingDirectories",
+    "blockWritesOutsideWorkingDirectories",
+    "denyInsteadOfPrompting"
+  ],
+  "settings_keys": [
+    "advisorModel",
+    "agent",
+    "agentPushNotifEnabled",
+    "allowAllClaudeAiMcps",
+    "allowClaudeInChromeWithManagedMcp",
+    "allowedAdminConsoleOrgUUIDs",
+    "allowedChannelPlugins",
+    "allowedHttpHookUrls",
+    "allowedMcpServers",
+    "allowedProviders",
+    "allowManagedHooksOnly",
+    "allowManagedMcpServersOnly",
+    "allowManagedPermissionRulesOnly",
+    "alwaysThinkingEnabled",
+    "apiKeyHelper",
+    "appendPlugins",
+    "askUserQuestionTimeout",
+    "attribution",
+    "attributionProject",
+    "attributionProjectPolicy",
+    "autoCompactEnabled",
+    "autoCompactWindow",
+    "autoContinueAtUsageLimit",
+    "autoMemoryDirectory",
+    "autoMemoryEnabled",
+    "autoMode",
+    "autoScrollEnabled",
+    "autoUpdatesChannel",
+    "availableModels",
+    "availableModelsMatch",
+    "awaySummaryEnabled",
+    "awsAuthRefresh",
+    "awsCredentialExport",
+    "axScreenReader",
+    "bashEditDiffEnabled",
+    "bashOutputMaxChars",
+    "blockedMarketplaces",
+    "browserExternalPageTools",
+    "channelsEnabled",
+    "claudeMd",
+    "claudeMdExcludes",
+    "cleanupPeriodDays",
+    "companyAnnouncements",
+    "crossSessionInbound",
+    "defaultShell",
+    "deniedMcpServers",
+    "deniedModels",
+    "desktopSessionCleanupPeriodDays",
+    "dialogExpiry",
+    "disableAgentView",
+    "disableAllHooks",
+    "disableAutoMode",
+    "disableBrowserExternalNavigation",
+    "disableBundledSkills",
+    "disableClaudeAiConnectors",
+    "disableCommandPluginSources",
+    "disableDeepLinkRegistration",
+    "disableDesktopLocalSessions",
+    "disableDirectMcpSkills",
+    "disabledMcpjsonServers",
+    "disableMobileSimulatorTools",
+    "disableRemoteControl",
+    "disableRemotePreviewScripts",
+    "disableSideloadFlags",
+    "disableSkillShellExecution",
+    "disableWindowsBashCommandSplit",
+    "disableWorkflows",
+    "editorMode",
+    "effortLevel",
+    "emojiCompletionEnabled",
+    "enableAllProjectMcpServers",
+    "enableArtifact",
+    "enabledMcpjsonServers",
+    "enabledPlugins",
+    "enableWorkflows",
+    "enforceAnthropicSignIn",
+    "enforceAvailableModels",
+    "env",
+    "extraKnownMarketplaces",
+    "fallbackModel",
+    "fastMode",
+    "fastModePerSessionOptIn",
+    "feedbackDrafts",
+    "feedbackSurveyRate",
+    "fileCheckpointingEnabled",
+    "fileSuggestion",
+    "footerLinksRegexes",
+    "forceLoginGatewayUrl",
+    "forceLoginMethod",
+    "forceLoginOrgUUID",
+    "forceRemoteSettingsRefresh",
+    "gatewayInternalNetworks",
+    "gcpAuthRefresh",
+    "hooks",
+    "httpHookAllowedEnvVars",
+    "idleCompaction",
+    "includeGitInstructions",
+    "inputNeededNotifEnabled",
+    "isolatePeerMachines",
+    "language",
+    "managedMcpServers",
+    "managedSourcesBehavior",
+    "maxEffortLevel",
+    "maxProseWidth",
+    "minimumVersion",
+    "model",
+    "modelOverrides",
+    "modelPicker",
+    "modelPricing",
+    "modelSettings",
+    "otelHeadersHelper",
+    "outputStyle",
+    "parentSettingsBehavior",
+    "permissions",
+    "plansDirectory",
+    "pluginConfigs",
+    "pluginSuggestionMarketplaces",
+    "pluginTrustMessage",
+    "policyHelper",
+    "preferredNotifChannel",
+    "prefersReducedMotion",
+    "prependPlugins",
+    "processWrapper",
+    "promptCacheTtl",
+    "promptSuggestionEnabled",
+    "prUrlTemplate",
+    "remote",
+    "remoteControlAtStartup",
+    "requiredMaximumVersion",
+    "requiredMinimumVersion",
+    "respectGitignore",
+    "respondToBashCommands",
+    "sandbox",
+    "showClearContextOnPlanAccept",
+    "showThinkingSummaries",
+    "showTurnDuration",
+    "skillListingBudgetFraction",
+    "skillListingMaxDescChars",
+    "skillOverrides",
+    "skipAutoPermissionPrompt",
+    "skipDangerousModePermissionPrompt",
+    "skipWebFetchPreflight",
+    "spellcheck",
+    "spinnerTipsEnabled",
+    "spinnerTipsOverride",
+    "spinnerVerbs",
+    "sshConfigs",
+    "sshHostAllowlist",
+    "sshHostCommands",
+    "statusLine",
+    "strictKnownMarketplaces",
+    "strictPluginOnlyCustomization",
+    "subagentPromptCacheTtl",
+    "switchModelsOnFlag",
+    "syncClaudeAiPlugins",
+    "syncClaudeAiSkills",
+    "syntaxHighlightingDisabled",
+    "teammateMode",
+    "terminalProgressBarEnabled",
+    "terminalTitleFromRename",
+    "theme",
+    "timeFormat",
+    "timeZone",
+    "tui",
+    "ultracode",
+    "useAutoModeDuringPlan",
+    "verbose",
+    "viewMode",
+    "vimInsertModeRemaps",
+    "voice",
+    "voiceEnabled",
+    "wheelScrollAccelerationEnabled",
+    "workflowKeywordTriggerEnabled",
+    "workflowSizeGuideline",
+    "worktree",
+    "wslInheritsWindowsSettings"
+  ],
+  "settings_files": [
+    "~/.claude/settings.json: User scope, you in every project on this machine",
+    ".claude/settings.json: Shared project scope, everyone in the project (commit it)",
+    ".claude/settings.local.json: Project local scope, you in this project only (kept out of git)",
+    "managed-settings.json and other managed sources (MDM policy, server-managed settings): Managed scope, organization-wide, cannot be overridden",
+    "--settings <file-or-json>: Command line, one session only",
+    "~/.claude.json: Global config keys only (and MCP local/user scope servers), not settings.json keys",
+    "Precedence, highest first: managed, command line (--settings), .claude/settings.local.json, .claude/settings.json, ~/.claude/settings.json; list keys such as permissions.allow merge"
+  ],
+  "skill_frontmatter": [
+    "name",
+    "description",
+    "when_to_use",
+    "argument-hint",
+    "arguments",
+    "disable-model-invocation",
+    "user-invocable",
+    "allowed-tools",
+    "disallowed-tools",
+    "model",
+    "effort",
+    "context",
+    "agent",
+    "background",
+    "hooks",
+    "paths",
+    "shell",
+    "metadata",
+    "license",
+    "compatibility"
+  ],
+  "skill_frontmatter_required": [],
+  "skill_limits": {
+    "name_max": null,
+    "description_max": 1536,
+    "description_max_note": "combined description + when_to_use text is truncated at 1,536 characters in the skill listing; configurable with skillListingMaxDescChars",
+    "compatibility_max": 500,
+    "skill_md_max_lines_recommended": 500,
+    "listing_budget_fraction_of_context": 0.01,
+    "compaction_reattach_tokens_per_skill": 5000,
+    "compaction_reattach_tokens_total": 25000,
+    "frontmatter_hooks_per_source_max": 1024,
+    "frontmatter_hook_matcher_chars_per_source_max": 16384,
+    "agent_skills_spec_portable_fields": [
+      "name",
+      "description",
+      "license",
+      "compatibility",
+      "metadata",
+      "allowed-tools"
+    ]
+  },
+  "subagent_frontmatter": [
+    "name",
+    "description",
+    "tools",
+    "disallowedTools",
+    "model",
+    "permissionMode",
+    "maxTurns",
+    "autoCompactWindow",
+    "skills",
+    "mcpServers",
+    "hooks",
+    "memory",
+    "background",
+    "omitClaudeMd",
+    "effort",
+    "isolation",
+    "color",
+    "initialPrompt",
+    "experimental"
+  ],
+  "subagent_frontmatter_required": [
+    "name",
+    "description"
+  ],
+  "memory_file_names": [
+    "CLAUDE.md",
+    ".claude/CLAUDE.md",
+    "CLAUDE.local.md",
+    "~/.claude/CLAUDE.md",
+    "AGENTS.md",
+    ".claude/AGENTS.md",
+    ".claude/rules/*.md",
+    "~/.claude/rules/*.md",
+    "/Library/Application Support/ClaudeCode/CLAUDE.md",
+    "/etc/claude-code/CLAUDE.md",
+    "C:\\Program Files\\ClaudeCode\\CLAUDE.md",
+    "MEMORY.md (auto memory index; first 200 lines or 25KB load at session start)",
+    "Imports: @path/to/import inside CLAUDE.md, recursive up to four hops"
+  ],
+  "memory_import_syntax": "`@path/to/import` inside a CLAUDE.md file; relative paths resolve relative to the file containing the import; absolute paths allowed; imported files can recursively import others with a maximum depth of four hops.",
+  "memory_line_guidance": 200,
+  "mcp_json": {
+    "top_level_key": "mcpServers",
+    "server_fields": [
+      "type",
+      "command",
+      "args",
+      "env",
+      "url",
+      "headers",
+      "headersHelper",
+      "timeout",
+      "alwaysLoad",
+      "oauth",
+      "oauth.clientId",
+      "oauth.callbackPort",
+      "oauth.authServerMetadataUrl",
+      "oauth.scopes"
+    ],
+    "env_expansion_syntax": "`${VAR}` expands to the value of VAR; `${VAR:-default}` uses default when VAR is unset. Allowed in a server's command, args, env, url, or headers values."
+  },
+  "plugin_manifest_fields": [
+    "$schema",
+    "name",
+    "displayName",
+    "version",
+    "description",
+    "author",
+    "homepage",
+    "repository",
+    "license",
+    "keywords",
+    "metadata",
+    "icon",
+    "documentationUrl",
+    "supportUrl",
+    "privacyPolicyUrl",
+    "termsOfServiceUrl",
+    "defaultEnabled",
+    "engines",
+    "dependencies",
+    "network",
+    "userConfig",
+    "types",
+    "channels",
+    "skills",
+    "commands",
+    "agents",
+    "hooks",
+    "mcpServers",
+    "lspServers",
+    "outputStyles",
+    "workflows",
+    "experimental",
+    "experimental.themes",
+    "experimental.monitors",
+    "experimental.evals"
+  ],
+  "marketplace_fields": [
+    "name",
+    "owner",
+    "plugins",
+    "$schema",
+    "description",
+    "version",
+    "metadata.description",
+    "metadata.version",
+    "metadata.pluginRoot",
+    "forceRemoveDeletedPlugins",
+    "allowCrossMarketplaceDependenciesOn",
+    "renames",
+    "plugins[].name",
+    "plugins[].source",
+    "plugins[].description",
+    "plugins[].version",
+    "plugins[].category",
+    "plugins[].tags",
+    "plugins[].strict",
+    "plugins[].relevance",
+    "plugins[].dependencies",
+    "plugins[].engines",
+    "plugins[].defaultEnabled",
+    "plugins[].displayName",
+    "plugins[].metadata",
+    "plugins[].headers",
+    "plugins[].headersHelper"
+  ],
+  "docs": {
+    "hook_events": "cc:hooks",
+    "hook_handler_types": "cc:hooks",
+    "hook_exit_codes": "cc:hooks",
+    "hook_matcher_events": "cc:hooks",
+    "hook_config_shape": "cc:hooks",
+    "hook_input_fields": "cc:hooks",
+    "hook_json_output_fields": "cc:hooks",
+    "permission_modes": "cc:permission-modes",
+    "permission_rule_syntax": "cc:permissions",
+    "permission_rule_keys": "cc:settings-reference",
+    "settings_keys": "cc:settings-reference",
+    "settings_files": "cc:settings",
+    "skill_frontmatter": "cc:skills",
+    "skill_frontmatter_required": "cc:skills",
+    "skill_limits": "cc:skills",
+    "subagent_frontmatter": "cc:sub-agents",
+    "subagent_frontmatter_required": "cc:sub-agents",
+    "memory_file_names": "cc:memory",
+    "memory_import_syntax": "cc:memory",
+    "memory_line_guidance": "cc:memory",
+    "mcp_json": "cc:mcp",
+    "plugin_manifest_fields": "cc:plugins/manifest-reference",
+    "marketplace_fields": "cc:plugins/marketplace-reference",
+    "skill_portable_limits": "api:agents-and-tools/agent-skills/best-practices"
+  },
+  "skill_portable_limits": {
+    "name_max": 64,
+    "description_max": 1024,
+    "reserved_words": [
+      "anthropic",
+      "claude"
+    ],
+    "note": "Agent Skills rules for claude.ai and API uploads; stricter than Claude Code's 1,536-character listing truncation, so a portable skill follows these."
+  }
+}

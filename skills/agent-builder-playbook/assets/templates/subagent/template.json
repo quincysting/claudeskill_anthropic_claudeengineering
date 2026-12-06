@@ -1,0 +1,24 @@
+{
+  "description": "A custom subagent definition in .claude/agents/",
+  "files": [
+    {"src": "agent.md.tmpl", "dst": ".claude/agents/{{name}}.md"}
+  ],
+  "variables": {
+    "name": {
+      "default": "reviewer",
+      "pattern": "(?=.{1,64}\\Z)[a-z0-9]+(?:-[a-z0-9]+)*",
+      "help": "lowercase words joined by hyphens"
+    },
+    "description": {
+      "default": "Reviews recent changes for correctness and reports each problem with file and line. Use after code edits and before a commit.",
+      "pattern": "[^\\r\\n]{3,1000}",
+      "help": "what the subagent does and when Claude should delegate to it, on one line"
+    },
+    "tools": {
+      "default": "Read, Grep, Glob",
+      "pattern": "[A-Za-z0-9_, *()-]{0,300}",
+      "help": "comma-separated tool names; give only the tools the job needs"
+    }
+  },
+  "next_steps": "1. Edit .claude/agents/{{name}}.md: the body is the subagent's system prompt, so say what to do, what to return, and what not to do.\n2. Keep the tool list minimal; a reviewer rarely needs Write or Bash.\n3. Lint it: python scripts/check.py .claude/agents/{{name}}.md\n4. Try it: ask Claude to use the {{name}} subagent on a small task and read what it returns."
+}

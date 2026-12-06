@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": ["Bash(npm run test:*)", "Read"],
+    "deny": ["Read(./.env)", "mcp__github__delete_repo"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {"matcher": "Edit|Write", "hooks": [{"type": "command", "command": "python .claude/hooks/protect.py"}]}
+    ]
+  }
+}

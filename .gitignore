@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.zip
+.DS_Store
+.superpowers/
+.omc/
+evals/results/
+.impeccable/
+.env
+.venv/
+.claude/settings.local.json
+CLAUDE.local.md
