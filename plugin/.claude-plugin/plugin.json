@@ -1,6 +1,6 @@
 {
   "name": "agent-builder-playbook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scenario playbook for engineering with Claude: 40 cards for steering Claude Code and for building agents on the Claude API and Agent SDK, each with a recommended design, build steps, starter files, checks and official Anthropic references.",
   "author": {
     "name": "quincysting",

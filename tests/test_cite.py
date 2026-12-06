@@ -23,9 +23,9 @@ def run(*args: str, cards: Path = CARDS) -> subprocess.CompletedProcess:
 
 
 class CiteTest(unittest.TestCase):
-    def test_unknown_tag_is_no_result(self):
+    def test_unknown_tag_is_a_usage_error_like_an_unknown_card(self):
         result = run("--tag", "no-such-tag")
-        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
         self.assertIn("known tags", result.stderr)
 
     def test_card_refs_printed_in_order(self):

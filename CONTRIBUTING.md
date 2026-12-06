@@ -9,7 +9,7 @@ out of date.
   *Pitfalls* must rest on an Anthropic page listed in the card's `official_refs`, by its source id
   (`cc:hooks`, `api:build-with-claude/prompt-caching`, ...). Never write a docs link by hand. After
   adding an id, refresh the shipped catalog:
-  `python tools/catalog.py select --catalog tools/data/catalog_all.json --cards skills/agent-builder-playbook/scenarios --references skills/agent-builder-playbook/references --out skills/agent-builder-playbook/references/sources.json`.
+  `python tools/catalog.py select --catalog tools/data/catalog_all.json --cards plugin/skills/agent-builder-playbook/scenarios --references plugin/skills/agent-builder-playbook/references --out plugin/skills/agent-builder-playbook/references/sources.json`.
   If the page is too new to be in `tools/data/catalog_all.json`, say so in the pull request.
 - Label practice. Advice from books, talks or your own experience goes only under *From practice*,
   with its source, and must not contradict the docs. A new book needs a row in
@@ -26,11 +26,11 @@ From the repository root, with Python 3.9 or later and nothing to install:
 
 ```bash
 python -m unittest discover -s tests
-python tools/build_index.py --scenarios skills/agent-builder-playbook/scenarios --readme README.md
-python tools/gates.py cards --scenarios skills/agent-builder-playbook/scenarios \
-  --sources skills/agent-builder-playbook/references/sources.json
-python tools/gates.py index --scenarios skills/agent-builder-playbook/scenarios --readme README.md
-python tools/gates.py links --sources skills/agent-builder-playbook/references/sources.json
+python tools/build_index.py --scenarios plugin/skills/agent-builder-playbook/scenarios --readme README.md
+python tools/gates.py cards --scenarios plugin/skills/agent-builder-playbook/scenarios \
+  --sources plugin/skills/agent-builder-playbook/references/sources.json
+python tools/gates.py index --scenarios plugin/skills/agent-builder-playbook/scenarios --readme README.md
+python tools/gates.py links --sources plugin/skills/agent-builder-playbook/references/sources.json
 ```
 
 `gates.py links` needs the network and updates each source's `last_verified` date in
@@ -43,7 +43,7 @@ maintainer runs it before each release.
 If you change the skill's behaviour, run the evals too:
 
 ```bash
-claude plugin eval . --runs 3 --no-publish
+claude plugin eval plugin --runs 3 --no-publish
 ```
 
 ## Pull requests

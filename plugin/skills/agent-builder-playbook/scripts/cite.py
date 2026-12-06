@@ -4,7 +4,8 @@
 Usage: cite.py CARD_ID | --tag TAG [--json] [--dir PATH] [--sources PATH]
 
 Only URLs present in references/sources.json can be printed, so a citation can never be
-invented. Exit codes: 0 printed, 1 the card names an id missing from the catalog, 2 usage.
+invented. Exit codes: 0 printed, 1 the card names an id missing from the catalog, 2 usage
+(including an unknown card or tag).
 """
 from __future__ import annotations
 
@@ -57,7 +58,7 @@ def main(argv: List[str]) -> int:
         if not chosen:
             known = sorted({topic for source in sources.values() for topic in source.topics})
             print(f"cite.py: no source has tag {args.tag!r}; known tags: {', '.join(known)}", file=sys.stderr)
-            return 1
+            return 2
     else:
         try:
             cards = {c.id: c for c in load_cards(args.dir)}

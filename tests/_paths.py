@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-SKILL = REPO / "skills" / "agent-builder-playbook"
+SKILL = REPO / "plugin" / "skills" / "agent-builder-playbook"
 SCRIPTS = SKILL / "scripts"
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 

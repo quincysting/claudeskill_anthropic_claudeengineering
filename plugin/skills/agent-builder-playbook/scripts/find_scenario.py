@@ -95,6 +95,12 @@ def main(argv: List[str]) -> int:
         parser.print_usage(sys.stderr)
         print("find_scenario.py: error: the query is empty", file=sys.stderr)
         return 2
+    if args.top < 1:
+        print("find_scenario.py: error: --top must be 1 or more", file=sys.stderr)
+        return 2
+    if not args.dir.is_dir():
+        print(f"find_scenario.py: no such folder: {args.dir}", file=sys.stderr)
+        return 2
     try:
         cards = load_cards(args.dir)
     except (OSError, ValueError) as exc:

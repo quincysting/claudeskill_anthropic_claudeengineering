@@ -52,6 +52,15 @@ class CliTest(unittest.TestCase):
         result = run("  ")
         self.assertEqual(result.returncode, 2)
 
+    def test_missing_dir_is_a_usage_error(self):
+        result = subprocess.run([sys.executable, str(SCRIPT), "hook", "--dir", str(CARDS / "no-such-dir")],
+                                capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+
+    def test_top_below_one_is_a_usage_error(self):
+        for top in ("0", "-1"):
+            self.assertEqual(run("hook", "--top", top).returncode, 2, top)
+
     def test_non_english_query_exits_1_cleanly(self):
         result = run("如何")
         self.assertEqual(result.returncode, 1)

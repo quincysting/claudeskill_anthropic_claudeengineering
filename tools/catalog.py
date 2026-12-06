@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Dict, Iterable, List
 from urllib.parse import urlparse
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "agent-builder-playbook" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "plugin" / "skills" / "agent-builder-playbook" / "scripts"))
 
 from _lib import FrontMatterError, parse_front_matter, use_utf8_stdout  # noqa: E402
 

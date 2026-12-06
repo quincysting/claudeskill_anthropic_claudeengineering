@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Maintainer tool: write scenarios/INDEX.md from the cards' front matter.
 
-Usage: build_index.py --scenarios skills/agent-builder-playbook/scenarios [--readme README.md]
+Usage: build_index.py --scenarios plugin/skills/agent-builder-playbook/scenarios [--readme README.md]
 The index, and the README catalogue between its marker comments, are generated, never hand-edited;
 `gates.py index` fails when either is out of date.
 """
@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 from typing import List
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "agent-builder-playbook" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "plugin" / "skills" / "agent-builder-playbook" / "scripts"))
 
 from _lib import Card, load_cards  # noqa: E402
 

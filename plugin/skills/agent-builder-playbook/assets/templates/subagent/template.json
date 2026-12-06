@@ -16,8 +16,8 @@
     },
     "tools": {
       "default": "Read, Grep, Glob",
-      "pattern": "[A-Za-z0-9_, *()-]{0,300}",
-      "help": "comma-separated tool names; give only the tools the job needs"
+      "pattern": "(?=.{1,300}\\Z)[A-Za-z_][A-Za-z0-9_-]*(?:\\((?:[^()\\r\\n#:]|:(?! ))*\\))?(?: *, *[A-Za-z_][A-Za-z0-9_-]*(?:\\((?:[^()\\r\\n#:]|:(?! ))*\\))?)*",
+      "help": "comma-separated tool names such as Read, Grep, Bash(git diff *); give only the tools the job needs. To let the subagent inherit every tool, delete the tools line afterwards"
     }
   },
   "next_steps": "1. Edit .claude/agents/{{name}}.md: the body is the subagent's system prompt, so say what to do, what to return, and what not to do.\n2. Keep the tool list minimal; a reviewer rarely needs Write or Bash.\n3. Lint it: python scripts/check.py .claude/agents/{{name}}.md\n4. Try it: ask Claude to use the {{name}} subagent on a small task and read what it returns."

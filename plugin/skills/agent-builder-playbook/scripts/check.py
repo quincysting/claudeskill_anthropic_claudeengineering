@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from dataclasses import asdict, dataclass
@@ -216,7 +217,7 @@ class Checker:
                     if not isinstance(handler, dict) or "type" not in handler:
                         self.add("SET003", "error", path, 1, f"{event}: a handler has no 'type'",
                                  "add \"type\": \"command\" (or another documented type)", "hooks")
-                    elif handler["type"] == "command" and not str(handler.get("command", "")).strip():
+                    elif handler["type"] == "command" and not str(handler.get("command") or "").strip():
                         self.add("SET003", "error", path, 1, f"{event}: a command handler has no 'command'",
                                  "add the command to run", "hooks")
 
@@ -318,7 +319,7 @@ class Checker:
             except OSError:
                 continue
             for number, line in enumerate(lines, start=1):
-                match = pattern.search(line)
+                match = pattern.search(identifier_words(line))
                 if match:
                     word = match.group(1).lower()
                     self.add("GLO002", "warning", file, number,
@@ -331,15 +332,25 @@ ROOTED = re.compile(r"^([A-Za-z]:|[/\\])")
 PATH_BLIND_TOOLS = {"Write", "NotebookEdit", "MultiEdit", "Glob", "Grep"}
 
 
-def walk(data: object, key: str = "") -> Iterable[tuple]:
-    if isinstance(data, dict):
-        for k, v in data.items():
-            yield from walk(v, str(k))
-    elif isinstance(data, list):
-        for v in data:
-            yield from walk(v, key)
-    else:
-        yield key, data
+CAMEL_BREAK = re.compile(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])")
+
+
+def identifier_words(line: str) -> str:
+    """customerId and get_customer read as 'customer Id' and 'get customer', so \\b sees the word."""
+    return CAMEL_BREAK.sub(" ", line).replace("_", " ")
+
+
+def walk(data: object) -> Iterable[tuple]:
+    """(key, leaf) pairs in document order, without recursion, so deep nesting cannot crash it."""
+    stack = [("", data)]
+    while stack:
+        key, value = stack.pop()
+        if isinstance(value, dict):
+            stack.extend((str(k), v) for k, v in reversed(list(value.items())))
+        elif isinstance(value, list):
+            stack.extend((key, v) for v in reversed(value))
+        else:
+            yield key, value
 
 
 def glossary_rows(text: str) -> list:
@@ -371,9 +382,20 @@ def iter_files(root: Path) -> Iterable[Path]:
     if root.is_file():
         yield root
         return
-    for path in sorted(root.rglob("*")):
-        if path.is_file() and not any(part in SKIP_DIRS for part in path.parts):
-            yield path
+    # os.walk lets skipped folders be pruned before they are read; the real-path set stops a
+    # junction or link back up the tree from repeating the same files.
+    seen = set()
+    for folder, dirs, files in os.walk(root):
+        real = os.path.realpath(folder)
+        if real in seen:
+            dirs[:] = []
+            continue
+        seen.add(real)
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+        for name in sorted(files):
+            path = Path(folder, name)
+            if path.is_file():
+                yield path
 
 
 def route(path: Path) -> Optional[Callable[[Checker, Path], None]]:
@@ -403,7 +425,7 @@ def main(argv: List[str]) -> int:
     parser.add_argument("--schema", type=Path, default=skill_root() / "scripts" / "data" / "claude_code_schema.json")
     args = parser.parse_args(argv)
 
-    missing = [str(p) for p in args.paths if not p.exists()]
+    missing = [str(p) for p in [*args.paths, *([args.code] if args.code else [])] if not p.exists()]
     if missing:
         print(f"check.py: no such path: {', '.join(missing)}", file=sys.stderr)
         return 2

@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "agent-builder-playbook",
-      "source": "./",
+      "source": "./plugin",
       "description": "Scenario playbook for engineering with Claude: 40 cards for steering Claude Code and for building agents on the Claude API and Agent SDK, each with a recommended design, build steps, starter files, checks and official Anthropic references."
     }
   ]

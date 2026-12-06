@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -276,6 +277,46 @@ class SubagentAndGlossaryTest(CheckTestCase):
         result = run(self.root, extra=("--code", str(self.root / "src")))
         self.assertIn("GLO002", rules(result))
         self.assertNotIn("GLO002", rules(run(self.root)))
+
+    def test_glo002_finds_camel_and_snake_case_identifiers(self):
+        self.write("src/billing.py", "customerId = 1\nx = get_customer()\nclientele = 2\n")
+        result = run(self.root, extra=("--code", str(self.root / "src")))
+        found = sorted(f["line"] for f in json.loads(result.stdout)["findings"] if f["rule"] == "GLO002")
+        self.assertEqual(found, [1, 2])
+
+
+class RobustnessTest(CheckTestCase):
+    def test_missing_code_folder_is_a_usage_error(self):
+        result = run(self.root, extra=("--code", str(self.root / "no-such-src")))
+        self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+
+    def test_null_hook_command_is_an_error(self):
+        self.write(".claude/settings.json", json.dumps({"hooks": {"PreToolUse": [
+            {"matcher": "Edit", "hooks": [{"type": "command", "command": None}]}]}}))
+        self.assertIn("SET003", rules(run(self.root)))
+
+    def test_walk_handles_nesting_deeper_than_the_recursion_limit(self):
+        import check
+        data = "leaf"
+        for _ in range(5000):
+            data = [data]
+        self.assertEqual(list(check.walk({"env": data})), [("env", "leaf")])
+
+    def test_folder_loop_is_walked_once(self):
+        self.write("a/CLAUDE.md", "@missing.md\n")
+        link = self.root / "a" / "back"
+        if os.name == "nt":
+            import _winapi
+            _winapi.CreateJunction(str(self.root), str(link))
+        else:
+            os.symlink(self.root, link, target_is_directory=True)
+        try:
+            result = run(self.root)
+        finally:
+            os.rmdir(link) if os.name == "nt" else os.unlink(link)
+        self.assertNotIn("Traceback", result.stderr)
+        found = [f for f in json.loads(result.stdout)["findings"] if f["rule"] == "MEM002"]
+        self.assertEqual(len(found), 1, found)
 
 
 class EncodingTest(CheckTestCase):

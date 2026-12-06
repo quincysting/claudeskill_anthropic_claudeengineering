@@ -6,8 +6,8 @@
   "variables": {
     "project": {
       "default": "This project",
-      "pattern": "[^\\r\\n<>]{2,100}",
-      "help": "the project name"
+      "pattern": "[^\\r\\n<>@]{2,100}",
+      "help": "the project name, without @ (CLAUDE.md reads @ as an import)"
     },
     "build_command": {
       "default": "npm run build",

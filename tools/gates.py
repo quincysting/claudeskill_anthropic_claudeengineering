@@ -226,7 +226,7 @@ def links(sources: Path) -> List[str]:
 
 
 def main(argv: List[str]) -> int:
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "agent-builder-playbook" / "scripts"))
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "plugin" / "skills" / "agent-builder-playbook" / "scripts"))
     parser = argparse.ArgumentParser(description="Maintainer release gates.")
     sub = parser.add_subparsers(dest="gate", required=True)
     cov = sub.add_parser("coverage")
@@ -260,7 +260,7 @@ def main(argv: List[str]) -> int:
         problems = links(args.sources)
     elif args.gate == "all":
         root = Path(__file__).resolve().parent.parent
-        skill = root / "skills" / "agent-builder-playbook"
+        skill = root / "plugin" / "skills" / "agent-builder-playbook"
         scen, srcs = skill / "scenarios", skill / "references" / "sources.json"
         readme = root / "README.md"
         problems = (cards(scen, srcs) + coverage(root / "tools" / "data" / "coverage.json", scen)

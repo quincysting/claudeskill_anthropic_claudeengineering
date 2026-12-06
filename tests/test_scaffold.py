@@ -44,6 +44,21 @@ class ScaffoldTest(unittest.TestCase):
         self.assertIn('"Extracts line items from invoices. Use when the user mentions invoices or receipts."', text)
         self.assertNotIn("{{", text)
 
+    def test_at_sign_rejected_where_claude_md_would_read_an_import(self):
+        for kind, value in (("claude-md", "project=@acme/web"), ("glossary", "domain=@billing")):
+            result = scaffold(kind, "--out", str(self.out), "--set", value)
+            self.assertEqual(result.returncode, 2, kind + result.stderr)
+
+    def test_subagent_tools_must_be_tool_names(self):
+        for bad in ("*", "- Read", "", "Read, Bash(rm -rf # x)"):
+            result = scaffold("subagent", "--out", str(self.out), "--set", f"tools={bad}")
+            self.assertEqual(result.returncode, 2, repr(bad) + result.stderr)
+        good = "Read, Grep, Bash(git diff *), mcp__github__get_issue, Agent(worker, researcher)"
+        result = scaffold("subagent", "--out", str(self.out), "--set", f"tools={good}")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        agent = (self.out / ".claude" / "agents" / "reviewer.md").read_text(encoding="utf-8")
+        self.assertIn(f"tools: {good}\n", agent)
+
     def test_permissions_next_steps_match_the_docs(self):
         # cc:permissions: Read/Edit deny rules also apply to file commands such as cat in analyzable Bash.
         result = scaffold("permissions", "--out", str(self.out))
